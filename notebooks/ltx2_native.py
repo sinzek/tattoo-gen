@@ -6,6 +6,7 @@ import hashlib
 import json
 import os
 from pathlib import Path
+import subprocess
 import tempfile
 import time
 
@@ -26,37 +27,69 @@ RECIPE = {
     "checkpoint_file": CHECKPOINT, "code_revision": CODE_REVISION,
     "encoder_repository": ENCODER, "encoder_revision": ENCODER_REVISION,
 }
+PROPOSED_GUIDANCE = 4.0
 
 
-def make_plan(phase, csv_path, frames, prompt_ids, seed):
+def read_prompts(csv_path):
+    with csv_path.open(encoding="utf-8-sig", newline="") as file:
+        reader = csv.DictReader(file)
+        if not {"prompt_id", "prompt_text"}.issubset(reader.fieldnames or ()):
+            raise ValueError(f"{csv_path} must have prompt_id and prompt_text columns.")
+        rows = list(reader)
+    try:
+        prompts = {int(row["prompt_id"]): (row["prompt_text"] or "").strip() for row in rows}
+    except (TypeError, ValueError) as error:
+        raise ValueError(f"{csv_path} contains an invalid prompt ID.") from error
+    if len(prompts) != len(rows) or not all(prompts.values()) or any(pid < 1 for pid in prompts):
+        raise ValueError(f"{csv_path} must contain unique positive IDs and nonempty prompts.")
+    return prompts
+
+
+def make_plan(phase, csv_path, frames, prompt_ids, seed, *, revised_csv=None, video_guidance=None):
     if not 0 <= seed < 2**63:
         raise ValueError("Seed must be a nonnegative SQLite integer.")
     if not frames or len(frames) != len(set(frames)) or any(n < 9 or n % 8 != 1 for n in frames):
         raise ValueError("Use distinct frame counts of the form 8n+1, each at least 9.")
-    with csv_path.open(encoding="utf-8-sig", newline="") as file:
-        rows = list(csv.DictReader(file))
-    prompts = {int(row["prompt_id"]): row["prompt_text"].strip() for row in rows}
-    if len(prompts) != len(rows) or not all(prompts.values()) or any(pid < 1 for pid in prompts):
-        raise ValueError("The CSV must contain unique positive IDs and nonempty prompts.")
-    if phase == "baseline":
+    prompts = read_prompts(csv_path)
+    if revised_csv is not None and phase != "proposed":
+        raise ValueError("Revised prompts are supported only for the proposed phase.")
+    if video_guidance is not None and (revised_csv is None or video_guidance not in (3.0, 4.0)):
+        raise ValueError("Use video guidance 3.0 or 4.0 with a revised CSV.")
+    if phase in ("baseline", "proposed"):
         if set(prompts) != set(range(1, 51)) or prompt_ids or len(frames) != 1:
-            raise ValueError("Baseline requires the 50 dataset prompts and one fixed frame count.")
+            raise ValueError(f"{phase.capitalize()} requires the 50 dataset prompts and one fixed frame count.")
         prompt_ids = sorted(prompts)
+    elif phase == "guidance_test":
+        if prompt_ids != [1, 2, 3]:
+            raise ValueError("Use development prompts 1, 2, and 3 for the guidance test.")
     elif not prompt_ids or len(frames) < 2:
         raise ValueError("The duration test needs prompt IDs and at least two frame counts.")
+    recipe = RECIPE
+    if phase in ("guidance_test", "proposed"):
+        if frames != [49] or seed != 42:
+            raise ValueError("The guidance test and proposed batch require 49 frames and seed 42.")
+        recipe = {**RECIPE, "guidance": PROPOSED_GUIDANCE if video_guidance is None else video_guidance}
     if len(prompt_ids) != len(set(prompt_ids)) or not set(prompt_ids) <= set(prompts):
         raise ValueError("Requested prompt IDs must be distinct and present in the CSV.")
+    revised = read_prompts(revised_csv) if revised_csv is not None else None
+    if revised is not None and set(revised) != set(prompts):
+        raise ValueError("The revised CSV must use the same 50 prompt IDs as the original.")
+    if revised == prompts:
+        raise ValueError("The revised CSV contains exactly the original prompt text.")
     jobs = []
     for index, pid in enumerate(prompt_ids):
         # Rotate lengths by prompt to spread first-job effects across lengths.
         offset = index % len(frames)
         for count in frames[offset:] + frames[:offset]:
-            jobs.append({"prompt_id": pid, "prompt_text": prompts[pid], "seed": seed, "frames": count})
+            job = {"prompt_id": pid, "prompt_text": prompts[pid], "seed": seed, "frames": count}
+            if revised is not None:
+                job["generation_prompt_text"] = revised[pid]
+            jobs.append(job)
     return {
         "study_phase": phase,
-        "prompt_set": "dataset" if phase == "baseline" else "model_selection",
+        "prompt_set": "dataset" if phase in ("baseline", "proposed") else "model_selection",
         "model_version": f"{REPOSITORY}@{WEIGHTS_REVISION}",
-        "recipe": RECIPE,
+        "recipe": recipe,
         "jobs": jobs,
     }
 
@@ -66,14 +99,17 @@ def file_hash(path):
         return hashlib.file_digest(file, "sha256").hexdigest()
 
 
-def finished(path, expected):
+def finished(path, expected, recipe):
     video = path.with_suffix(".mp4")
     if not path.exists():
         return False
     sidecar = json.loads(path.read_text())
-    fields = ("study_phase", "prompt_set", "prompt_id", "prompt_text", "model_version", "seed")
-    if (any(sidecar.get(key) != expected[key] for key in fields)
-            or sidecar.get("settings", {}).get("frames") != expected["frames"]
+    fields = ("study_phase", "method", "prompt_set", "prompt_id", "prompt_text",
+              "generation_prompt_text", "model_version", "seed")
+    settings = sidecar.get("settings", {})
+    if (any(sidecar.get(key) != expected.get(key) for key in fields)
+            or any(settings.get(key) != value for key, value in recipe.items())
+            or settings.get("frames") != expected["frames"]
             or not video.is_file() or file_hash(video) != sidecar.get("video_sha256")):
         raise ValueError(f"Existing output conflicts with this plan or has damaged files: {path}")
     return True
@@ -117,7 +153,7 @@ def open_pipeline():
     return pipeline
 
 
-def render(pipeline, job, path):
+def render(pipeline, job, path, recipe):
     import torch
     from ltx_core.components.guiders import MultiModalGuiderParams
     from ltx_core.model.video_vae import AUTO_TILING, get_video_chunks_number
@@ -125,30 +161,31 @@ def render(pipeline, job, path):
 
     def guider(scale):
         return MultiModalGuiderParams(
-            cfg_scale=scale, stg_scale=RECIPE["stg_scale"], rescale_scale=RECIPE["rescale"],
-            modality_scale=RECIPE["modality_scale"], skip_step=0, stg_blocks=RECIPE["stg_layers"],
+            cfg_scale=scale, stg_scale=recipe["stg_scale"], rescale_scale=recipe["rescale"],
+            modality_scale=recipe["modality_scale"], skip_step=0, stg_blocks=recipe["stg_layers"],
         )
 
     torch.cuda.reset_peak_memory_stats()
     start = time.perf_counter()
     with torch.inference_mode():
         result = pipeline(
-            prompt=job["prompt_text"], seed=job["seed"], negative_prompt=RECIPE["negative_prompt"],
-            height=RECIPE["height"], width=RECIPE["width"], num_frames=job["frames"],
-            frame_rate=RECIPE["fps"], num_inference_steps=RECIPE["steps"],
-            video_guider_params=guider(RECIPE["guidance"]),
-            audio_guider_params=guider(RECIPE["audio_guidance"]), images=[],
-            enhance_prompt=False, tiling_config=AUTO_TILING, max_batch_size=1,
+            prompt=job.get("generation_prompt_text", job["prompt_text"]),
+            seed=job["seed"], negative_prompt=recipe["negative_prompt"],
+            height=recipe["height"], width=recipe["width"], num_frames=job["frames"],
+            frame_rate=recipe["fps"], num_inference_steps=recipe["steps"],
+            video_guider_params=guider(recipe["guidance"]),
+            audio_guider_params=guider(recipe["audio_guidance"]), images=[],
+            enhance_prompt=recipe["prompt_enhancement"], tiling_config=AUTO_TILING, max_batch_size=1,
         )
         if result.num_frames != job["frames"]:
             raise RuntimeError(f"Pipeline returned {result.num_frames} frames for requested {job['frames']}.")
         encode_video(
-            video=result.video, fps=RECIPE["fps"], audio=result.audio, output_path=str(path),
+            video=result.video, fps=recipe["fps"], audio=result.audio, output_path=str(path),
             video_chunks_number=get_video_chunks_number(result.num_frames, result.tiling_config),
         )
         torch.cuda.synchronize()
     return {
-        **RECIPE, "frames": job["frames"], "actual_frames": result.num_frames,
+        **recipe, "frames": job["frames"], "actual_frames": result.num_frames,
         "generation_and_export_seconds": time.perf_counter() - start,
         "gpu": torch.cuda.get_device_name(),
         "peak_allocated_gib": torch.cuda.max_memory_allocated() / 2**30,
@@ -156,7 +193,7 @@ def render(pipeline, job, path):
     }
 
 
-def run_plan(plan, output, continue_on_error):
+def run_plan(plan, output, continue_on_error, first_jobs=None):
     output.mkdir(parents=True, exist_ok=True)
     frozen = output / "plan.json"
     if frozen.exists():
@@ -169,19 +206,20 @@ def run_plan(plan, output, continue_on_error):
             staged.replace(frozen)
     pending = []
     phase = plan["study_phase"]
-    for job in plan["jobs"]:
+    recipe = plan["recipe"]
+    for job in plan["jobs"][:first_jobs]:
         stem = f"{phase.replace('_', '-')}-ltx2-p{job['prompt_id']:03}-s{job['seed']}-f{job['frames']}"
         sidecar = output / f"{stem}.json"
         expected = {
             **job, "study_phase": phase, "prompt_set": plan["prompt_set"],
-            "model_version": plan["model_version"],
+            "model_version": plan["model_version"], "method": "proposed" if phase == "proposed" else "baseline",
         }
-        if finished(sidecar, expected):
+        if finished(sidecar, expected, recipe):
             print("Verified completed job", stem, flush=True)
         else:
             pending.append((sidecar, expected))
     if not pending:
-        print("All jobs complete.")
+        print("All requested jobs complete.")
         return
 
     setup_start = time.perf_counter()
@@ -194,12 +232,12 @@ def run_plan(plan, output, continue_on_error):
         try:
             with tempfile.TemporaryDirectory(dir=output) as temporary:
                 video = Path(temporary) / sidecar.with_suffix(".mp4").name
-                settings = render(pipeline, job, video)
+                settings = render(pipeline, job, video, recipe)
                 if not video.stat().st_size:
                     raise RuntimeError("Encoder wrote an empty video.")
                 settings["session_setup_seconds"] = setup_seconds
                 record = {
-                    **job, "method": "baseline", "model_name": "LTX-2",
+                    **job, "model_name": "LTX-2",
                     "video_sha256": file_hash(video), "settings": settings,
                 }
                 record.pop("frames")
@@ -225,18 +263,24 @@ def run_plan(plan, output, continue_on_error):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--phase", required=True, choices=("duration_test", "baseline"))
+    parser.add_argument("--phase", required=True, choices=("duration_test", "baseline", "guidance_test", "proposed"))
     parser.add_argument("--csv", required=True, type=Path)
+    parser.add_argument("--revised-csv", type=Path, help="Revised generation text keyed by original prompt ID.")
+    parser.add_argument("--video-guidance", type=float, choices=(3.0, 4.0))
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--frames", nargs="+", type=int, required=True)
     parser.add_argument("--prompt-ids", nargs="+", type=int)
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--run", action="store_true")
+    parser.add_argument("--first-jobs", type=int, help="Run only the first N jobs of a frozen revised plan.")
     parser.add_argument("--continue-on-error", action="store_true")
     args = parser.parse_args()
-    plan = make_plan(args.phase, args.csv, args.frames, args.prompt_ids, args.seed)
+    plan = make_plan(args.phase, args.csv, args.frames, args.prompt_ids, args.seed,
+                     revised_csv=args.revised_csv, video_guidance=args.video_guidance)
+    if args.first_jobs is not None and (args.revised_csv is None or not 1 <= args.first_jobs <= len(plan["jobs"])):
+        parser.error("--first-jobs requires a revised CSV and a positive limit within the plan")
     if args.run:
-        run_plan(plan, args.output, args.continue_on_error)
+        run_plan(plan, args.output, args.continue_on_error, args.first_jobs)
     else:
         print(json.dumps(plan, indent=2))
 

@@ -1,0 +1,3379 @@
+{
+  "packet": "586bc4b78dc7ca908ade5c03c05eaad29f93aacdf529d3c72543e77b3b5579ed",
+  "clips": [
+    {
+      "generation_id": 1,
+      "prompt_id": 1,
+      "winner": {
+        "pair": "P001",
+        "images": [
+          2,
+          3
+        ],
+        "yes_votes": 3,
+        "ratings": [
+          5,
+          4,
+          3,
+          2
+        ],
+        "total": 70.0,
+        "notes": [
+          "",
+          "",
+          ""
+        ]
+      },
+      "frames": [
+        {
+          "image_id": 1,
+          "image_path": "data/images/baseline/generation_001/frame_000000.png",
+          "frame_number": 0,
+          "score": 42.256858825683594,
+          "sha256": "b5c7901412fa145dd00d7dfef63a9a767256ccc50b165c77e759d158192d36f3"
+        },
+        {
+          "image_id": 2,
+          "image_path": "data/images/baseline/generation_001/frame_000018.png",
+          "frame_number": 18,
+          "score": 69.29544830322266,
+          "sha256": "e86432fca9caeeea427f27928fc7a5a0a591b275f2bf8e3a9007e826c34b1e1a"
+        },
+        {
+          "image_id": 3,
+          "image_path": "data/images/baseline/generation_001/frame_000036.png",
+          "frame_number": 36,
+          "score": 71.57799530029297,
+          "sha256": "58f0414a8e88c7e6fef9cbbc26c224c135e44a7360a49395887bcefee9ba5420"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P001",
+          "images": [
+            2,
+            3
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            4,
+            3,
+            2
+          ],
+          "total": 70.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 2,
+      "prompt_id": 2,
+      "winner": null,
+      "frames": [
+        {
+          "image_id": 4,
+          "image_path": "data/images/baseline/generation_002/frame_000000.png",
+          "frame_number": 0,
+          "score": 60.79758834838867,
+          "sha256": "b1f160402884bf3939af370bd0d98e1e4ffadcb1d26de5d29f698af8a104640e"
+        },
+        {
+          "image_id": 5,
+          "image_path": "data/images/baseline/generation_002/frame_000018.png",
+          "frame_number": 18,
+          "score": 67.56356048583984,
+          "sha256": "a8dcaa740d5a5705be5e200a7637eee1df71b9a7889aa5c499a04fea5711f4c3"
+        },
+        {
+          "image_id": 6,
+          "image_path": "data/images/baseline/generation_002/frame_000036.png",
+          "frame_number": 36,
+          "score": 71.42698669433594,
+          "sha256": "676edaf9d92dddaca86ce37d8556889e6bf47f3f1498a5874a6aff082e0e7b57"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P002",
+          "images": [
+            4,
+            5
+          ],
+          "yes_votes": 2,
+          "ratings": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "total": null,
+          "notes": [
+            "Tattoo is larger in Frame B. Tattoo in Frame B has a section that extends toward the wrist, while in Frame A it does not.",
+            "",
+            ""
+          ]
+        },
+        {
+          "pair": "P003",
+          "images": [
+            4,
+            6
+          ],
+          "yes_votes": 2,
+          "ratings": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "total": null,
+          "notes": [
+            "Tattoo has an extra part in Frame B on the wrist (much like the previous pair)",
+            "",
+            ""
+          ]
+        },
+        {
+          "pair": "P004",
+          "images": [
+            5,
+            6
+          ],
+          "yes_votes": 2,
+          "ratings": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "total": null,
+          "notes": [
+            "The tattoo is not of a wolf",
+            "",
+            "Small differences and slightly different location in both frames"
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 3,
+      "prompt_id": 3,
+      "winner": {
+        "pair": "P007",
+        "images": [
+          8,
+          9
+        ],
+        "yes_votes": 3,
+        "ratings": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "total": 100.0,
+        "notes": [
+          "",
+          "",
+          ""
+        ]
+      },
+      "frames": [
+        {
+          "image_id": 7,
+          "image_path": "data/images/baseline/generation_003/frame_000000.png",
+          "frame_number": 0,
+          "score": 59.269107818603516,
+          "sha256": "37fdb36b301bf5319a9a55647ce8f839213e6e98724024686efefffd08e54632"
+        },
+        {
+          "image_id": 8,
+          "image_path": "data/images/baseline/generation_003/frame_000018.png",
+          "frame_number": 18,
+          "score": 68.67818450927734,
+          "sha256": "6f4dd7f3bf508dc5a04984646fa9d318d3f38b5e6e803e7c923c2f19636f9c66"
+        },
+        {
+          "image_id": 9,
+          "image_path": "data/images/baseline/generation_003/frame_000036.png",
+          "frame_number": 36,
+          "score": 67.1249008178711,
+          "sha256": "9d7ae5f2752cfabea717dec9a3228ccdefa68afe63508f17b73ede4dee55197a"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P005",
+          "images": [
+            7,
+            8
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            4,
+            4,
+            4,
+            5
+          ],
+          "total": 85.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "pair": "P006",
+          "images": [
+            7,
+            9
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            4,
+            4,
+            5,
+            5
+          ],
+          "total": 90.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "pair": "P007",
+          "images": [
+            8,
+            9
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            5,
+            5
+          ],
+          "total": 100.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 4,
+      "prompt_id": 4,
+      "winner": {
+        "pair": "P008",
+        "images": [
+          10,
+          11
+        ],
+        "yes_votes": 3,
+        "ratings": [
+          5,
+          4,
+          2,
+          5
+        ],
+        "total": 80.0,
+        "notes": [
+          "Tattoo does not depict a snake",
+          "",
+          ""
+        ]
+      },
+      "frames": [
+        {
+          "image_id": 10,
+          "image_path": "data/images/baseline/generation_004/frame_000000.png",
+          "frame_number": 0,
+          "score": 60.73393630981445,
+          "sha256": "fabcbdc035e7844a8908e1674a4dbe4c7470d5c027b1fc1bd7b9d077a0278d7a"
+        },
+        {
+          "image_id": 11,
+          "image_path": "data/images/baseline/generation_004/frame_000018.png",
+          "frame_number": 18,
+          "score": 71.19341278076172,
+          "sha256": "965786a9e696e02e20bd4c6763f23813405dbab67667bb812055e464ee5b02ab"
+        },
+        {
+          "image_id": 12,
+          "image_path": "data/images/baseline/generation_004/frame_000036.png",
+          "frame_number": 36,
+          "score": 66.47779846191406,
+          "sha256": "6716fca351b9c392df3d64233c95616429422bdd19ad7d1a2c89730c9fb510fa"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P008",
+          "images": [
+            10,
+            11
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            4,
+            2,
+            5
+          ],
+          "total": 80.0,
+          "notes": [
+            "Tattoo does not depict a snake",
+            "",
+            ""
+          ]
+        },
+        {
+          "pair": "P009",
+          "images": [
+            10,
+            12
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            4,
+            2,
+            3
+          ],
+          "total": 70.0,
+          "notes": [
+            "Tattoo does not depict a snake",
+            "",
+            ""
+          ]
+        },
+        {
+          "pair": "P010",
+          "images": [
+            11,
+            12
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            4,
+            2,
+            2
+          ],
+          "total": 65.0,
+          "notes": [
+            "Tattoo does not depict a snake",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 5,
+      "prompt_id": 5,
+      "winner": {
+        "pair": "P011",
+        "images": [
+          13,
+          14
+        ],
+        "yes_votes": 3,
+        "ratings": [
+          5,
+          5,
+          3,
+          1
+        ],
+        "total": 70.0,
+        "notes": [
+          "Tattoo does not depict a Raven",
+          "",
+          ""
+        ]
+      },
+      "frames": [
+        {
+          "image_id": 13,
+          "image_path": "data/images/baseline/generation_005/frame_000000.png",
+          "frame_number": 0,
+          "score": 67.38843536376953,
+          "sha256": "b89ff7b0799f7220909c08f3d9e7b1a3428ccdfd0fea0e34bf6f29831a96f9fb"
+        },
+        {
+          "image_id": 14,
+          "image_path": "data/images/baseline/generation_005/frame_000018.png",
+          "frame_number": 18,
+          "score": 66.11840057373047,
+          "sha256": "fc745c4db4e704c077a869a9c2127bbc2bd8da33ad391b6b68f8e1665f0ddd7e"
+        },
+        {
+          "image_id": 15,
+          "image_path": "data/images/baseline/generation_005/frame_000036.png",
+          "frame_number": 36,
+          "score": 66.98301696777344,
+          "sha256": "88d3907ec175b993add8ddc5eb8f15ec34d6dfd7968396cc6ab658b88552ebdf"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P011",
+          "images": [
+            13,
+            14
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            3,
+            1
+          ],
+          "total": 70.0,
+          "notes": [
+            "Tattoo does not depict a Raven",
+            "",
+            ""
+          ]
+        },
+        {
+          "pair": "P012",
+          "images": [
+            13,
+            15
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            3,
+            1
+          ],
+          "total": 70.0,
+          "notes": [
+            "Tattoo does not depict a raven, same body positioning in both frames, one is just zoomed in",
+            "",
+            ""
+          ]
+        },
+        {
+          "pair": "P013",
+          "images": [
+            14,
+            15
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            3,
+            1
+          ],
+          "total": 70.0,
+          "notes": [
+            "Almost the same exact frame, tattoo does not depict a raven",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 6,
+      "prompt_id": 6,
+      "winner": null,
+      "frames": [
+        {
+          "image_id": 16,
+          "image_path": "data/images/baseline/generation_006/frame_000000.png",
+          "frame_number": 0,
+          "score": 54.62346649169922,
+          "sha256": "da1af01d0477e41c07b7342899386174c272155e46a105c33a82e1643d6d255b"
+        },
+        {
+          "image_id": 17,
+          "image_path": "data/images/baseline/generation_006/frame_000018.png",
+          "frame_number": 18,
+          "score": 51.70391082763672,
+          "sha256": "eb7ac04704aebd045275e80aca5dcebe8b05dbe9b562182576f16f8ecfff72d4"
+        },
+        {
+          "image_id": 18,
+          "image_path": "data/images/baseline/generation_006/frame_000036.png",
+          "frame_number": 36,
+          "score": 48.2143669128418,
+          "sha256": "cf3eb6b0b88f23178eea2960d913686968304f7b107c2e62420cdde567a7f5da"
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "generation_id": 7,
+      "prompt_id": 7,
+      "winner": {
+        "pair": "P014",
+        "images": [
+          20,
+          21
+        ],
+        "yes_votes": 3,
+        "ratings": [
+          5,
+          5,
+          3,
+          2
+        ],
+        "total": 75.0,
+        "notes": [
+          "Doesn't exactly depict a compass",
+          "",
+          "Prompt specifies calf tattoo, yet generates a thigh tattoo."
+        ]
+      },
+      "frames": [
+        {
+          "image_id": 19,
+          "image_path": "data/images/baseline/generation_007/frame_000000.png",
+          "frame_number": 0,
+          "score": 40.746498107910156,
+          "sha256": "27b0d2db8748ebbd75abfe5d3e8772abe9f4cdb88e26a3f55a9152236c58b675"
+        },
+        {
+          "image_id": 20,
+          "image_path": "data/images/baseline/generation_007/frame_000018.png",
+          "frame_number": 18,
+          "score": 67.92046356201172,
+          "sha256": "d5a2b0b5af185354d08aa32c362fa26caaf5c76dfdfee96bf1c45249d5ca20af"
+        },
+        {
+          "image_id": 21,
+          "image_path": "data/images/baseline/generation_007/frame_000036.png",
+          "frame_number": 36,
+          "score": 66.77629852294922,
+          "sha256": "d593b17a3180de5bdcd202bc721e5652d2e7645fd0ff6d7daa8acbcadbfa416d"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P014",
+          "images": [
+            20,
+            21
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            3,
+            2
+          ],
+          "total": 75.0,
+          "notes": [
+            "Doesn't exactly depict a compass",
+            "",
+            "Prompt specifies calf tattoo, yet generates a thigh tattoo."
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 8,
+      "prompt_id": 8,
+      "winner": {
+        "pair": "P015",
+        "images": [
+          22,
+          23
+        ],
+        "yes_votes": 3,
+        "ratings": [
+          5,
+          5,
+          3,
+          1
+        ],
+        "total": 70.0,
+        "notes": [
+          "Does not depict a lion, but close.",
+          "",
+          ""
+        ]
+      },
+      "frames": [
+        {
+          "image_id": 22,
+          "image_path": "data/images/baseline/generation_008/frame_000000.png",
+          "frame_number": 0,
+          "score": 61.34370422363281,
+          "sha256": "461978b0a5d18ca238b80f849cf5bd6edea6547b5bfa630bf304252006b03fc2"
+        },
+        {
+          "image_id": 23,
+          "image_path": "data/images/baseline/generation_008/frame_000018.png",
+          "frame_number": 18,
+          "score": 58.438507080078125,
+          "sha256": "850e2410d92a6ea565e368a40f8395be0e6c25485c0fb206a599c83c720e16d1"
+        },
+        {
+          "image_id": 24,
+          "image_path": "data/images/baseline/generation_008/frame_000036.png",
+          "frame_number": 36,
+          "score": 55.83997344970703,
+          "sha256": "e58a780aa68890b85b1f86a369248e7409a0bc0d5d9658b9824a408a830a294b"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P015",
+          "images": [
+            22,
+            23
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            3,
+            1
+          ],
+          "total": 70.0,
+          "notes": [
+            "Does not depict a lion, but close.",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 9,
+      "prompt_id": 9,
+      "winner": null,
+      "frames": [
+        {
+          "image_id": 25,
+          "image_path": "data/images/baseline/generation_009/frame_000000.png",
+          "frame_number": 0,
+          "score": 51.69174575805664,
+          "sha256": "633f845ab02390a81c9710153a8313975f6313fd41d9070f37bd30c04120f86d"
+        },
+        {
+          "image_id": 26,
+          "image_path": "data/images/baseline/generation_009/frame_000018.png",
+          "frame_number": 18,
+          "score": 38.30059051513672,
+          "sha256": "1452bb1d364ba8e78fc675009f7ffba77dfd4b8965dd4ef0efb86e0443fe4680"
+        },
+        {
+          "image_id": 27,
+          "image_path": "data/images/baseline/generation_009/frame_000036.png",
+          "frame_number": 36,
+          "score": 49.81922912597656,
+          "sha256": "7841325c7b2496f7767cc704516efab385008fe0dcfd201f1af3200cf65b9f4b"
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "generation_id": 10,
+      "prompt_id": 10,
+      "winner": {
+        "pair": "P016",
+        "images": [
+          29,
+          30
+        ],
+        "yes_votes": 3,
+        "ratings": [
+          3,
+          5,
+          2,
+          3
+        ],
+        "total": 65.0,
+        "notes": [
+          "Not a mountain range",
+          "",
+          ""
+        ]
+      },
+      "frames": [
+        {
+          "image_id": 28,
+          "image_path": "data/images/baseline/generation_010/frame_000000.png",
+          "frame_number": 0,
+          "score": 51.834251403808594,
+          "sha256": "e878bf6c3b2ae7a12ce107de5e6f4eeaf642070bf92882f92b1c289f0815bfb7"
+        },
+        {
+          "image_id": 29,
+          "image_path": "data/images/baseline/generation_010/frame_000018.png",
+          "frame_number": 18,
+          "score": 64.75494384765625,
+          "sha256": "489e2f8b60702fc57f4ea238d3f54c91a8b6db7183f472f375164dca15f800f5"
+        },
+        {
+          "image_id": 30,
+          "image_path": "data/images/baseline/generation_010/frame_000036.png",
+          "frame_number": 36,
+          "score": 71.12278747558594,
+          "sha256": "25e554d664ec53d8bf148dc975c53ed08de0b2083ea247528f580b7c8e74ebc7"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P016",
+          "images": [
+            29,
+            30
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            3,
+            5,
+            2,
+            3
+          ],
+          "total": 65.0,
+          "notes": [
+            "Not a mountain range",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 11,
+      "prompt_id": 11,
+      "winner": {
+        "pair": "P017",
+        "images": [
+          31,
+          32
+        ],
+        "yes_votes": 3,
+        "ratings": [
+          5,
+          5,
+          2,
+          1
+        ],
+        "total": 65.0,
+        "notes": [
+          "No useful variation, tattoo does not depict a phoenix",
+          "",
+          ""
+        ]
+      },
+      "frames": [
+        {
+          "image_id": 31,
+          "image_path": "data/images/baseline/generation_011/frame_000000.png",
+          "frame_number": 0,
+          "score": 73.89507293701172,
+          "sha256": "5ee6e82c02472d4ad469e8cbb60edcaac19f76bc78959a89eee0648ac7283c94"
+        },
+        {
+          "image_id": 32,
+          "image_path": "data/images/baseline/generation_011/frame_000018.png",
+          "frame_number": 18,
+          "score": 74.2261734008789,
+          "sha256": "9f971ccde3414777e7ade5a9205f712118470830a08af3c91c8365ac6662cbf2"
+        },
+        {
+          "image_id": 33,
+          "image_path": "data/images/baseline/generation_011/frame_000036.png",
+          "frame_number": 36,
+          "score": 75.23770141601562,
+          "sha256": "2a5da890dc7b570f3e15c5b2d8548550758da7a41104db96b3b48fab2750ee31"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P017",
+          "images": [
+            31,
+            32
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            2,
+            1
+          ],
+          "total": 65.0,
+          "notes": [
+            "No useful variation, tattoo does not depict a phoenix",
+            "",
+            ""
+          ]
+        },
+        {
+          "pair": "P018",
+          "images": [
+            31,
+            33
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            2,
+            1
+          ],
+          "total": 65.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "pair": "P019",
+          "images": [
+            32,
+            33
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            2,
+            1
+          ],
+          "total": 65.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 12,
+      "prompt_id": 12,
+      "winner": null,
+      "frames": [
+        {
+          "image_id": 34,
+          "image_path": "data/images/baseline/generation_012/frame_000000.png",
+          "frame_number": 0,
+          "score": 53.847450256347656,
+          "sha256": "0e33c9c5c8eace3729fd69c3b21d1ad51f3866a2d1613acba523b736a04bea01"
+        },
+        {
+          "image_id": 35,
+          "image_path": "data/images/baseline/generation_012/frame_000018.png",
+          "frame_number": 18,
+          "score": 56.679847717285156,
+          "sha256": "41475a43de22baba5a7c2c082b405a96d84ecf101977d03361330d4744e6a8b4"
+        },
+        {
+          "image_id": 36,
+          "image_path": "data/images/baseline/generation_012/frame_000036.png",
+          "frame_number": 36,
+          "score": 58.38323974609375,
+          "sha256": "2142293aa0f44a0dcac734d3da903908998ab5ffa1841579e13a9d34dacbb5bf"
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "generation_id": 13,
+      "prompt_id": 13,
+      "winner": {
+        "pair": "P020",
+        "images": [
+          38,
+          39
+        ],
+        "yes_votes": 3,
+        "ratings": [
+          4,
+          4,
+          2,
+          4
+        ],
+        "total": 70.0,
+        "notes": [
+          "",
+          "",
+          ""
+        ]
+      },
+      "frames": [
+        {
+          "image_id": 37,
+          "image_path": "data/images/baseline/generation_013/frame_000000.png",
+          "frame_number": 0,
+          "score": 48.887611389160156,
+          "sha256": "14b85929361e687461942ad6e4fcc0828266c71e17ee9fab980c97d8520a5916"
+        },
+        {
+          "image_id": 38,
+          "image_path": "data/images/baseline/generation_013/frame_000018.png",
+          "frame_number": 18,
+          "score": 68.04869842529297,
+          "sha256": "d6e3d6c1dd3a946dbd2686a0b05c1bc59d9918a881eb58274846a03ce02037f4"
+        },
+        {
+          "image_id": 39,
+          "image_path": "data/images/baseline/generation_013/frame_000036.png",
+          "frame_number": 36,
+          "score": 68.62208557128906,
+          "sha256": "7b771779078c79eab18ce9edc5bfcb423a1d9a501c0c337b330358406b2af8b6"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P020",
+          "images": [
+            38,
+            39
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            4,
+            4,
+            2,
+            4
+          ],
+          "total": 70.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 14,
+      "prompt_id": 14,
+      "winner": {
+        "pair": "P021",
+        "images": [
+          40,
+          41
+        ],
+        "yes_votes": 3,
+        "ratings": [
+          5,
+          5,
+          4,
+          1
+        ],
+        "total": 75.0,
+        "notes": [
+          "",
+          "",
+          ""
+        ]
+      },
+      "frames": [
+        {
+          "image_id": 40,
+          "image_path": "data/images/baseline/generation_014/frame_000000.png",
+          "frame_number": 0,
+          "score": 69.08165740966797,
+          "sha256": "a5acda51d27ccef0708ac56fb40784dfb7511e0d256397b84369307b9988ea59"
+        },
+        {
+          "image_id": 41,
+          "image_path": "data/images/baseline/generation_014/frame_000018.png",
+          "frame_number": 18,
+          "score": 66.06836700439453,
+          "sha256": "d2b1e7a7d82ab1b737ca263cec7c79ea88fe35067dce566033c2070fd8d123b4"
+        },
+        {
+          "image_id": 42,
+          "image_path": "data/images/baseline/generation_014/frame_000036.png",
+          "frame_number": 36,
+          "score": 67.12824249267578,
+          "sha256": "cd30aa41f61dff1cf8477d17a2135dc7788fd6bfd67b5888b9f78ab5e5c78ee0"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P021",
+          "images": [
+            40,
+            41
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            4,
+            1
+          ],
+          "total": 75.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "pair": "P022",
+          "images": [
+            40,
+            42
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            4,
+            1
+          ],
+          "total": 75.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "pair": "P023",
+          "images": [
+            41,
+            42
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            4,
+            1
+          ],
+          "total": 75.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 15,
+      "prompt_id": 15,
+      "winner": {
+        "pair": "P024",
+        "images": [
+          43,
+          44
+        ],
+        "yes_votes": 3,
+        "ratings": [
+          5,
+          5,
+          2,
+          2
+        ],
+        "total": 70.0,
+        "notes": [
+          "Third arm???",
+          "The clear extra arm is made clear here but that is the only issue with the adherence to the prompt of course...",
+          ""
+        ]
+      },
+      "frames": [
+        {
+          "image_id": 43,
+          "image_path": "data/images/baseline/generation_015/frame_000000.png",
+          "frame_number": 0,
+          "score": 61.561378479003906,
+          "sha256": "17b449f5e00becde3f4e82f0a49386c12a4f532e7e2973f9368b512c67a44735"
+        },
+        {
+          "image_id": 44,
+          "image_path": "data/images/baseline/generation_015/frame_000018.png",
+          "frame_number": 18,
+          "score": 64.36935424804688,
+          "sha256": "3201074cfd4f340217f554ae2aca6d1af9be87d51e0f72aef629fd6ad6b96919"
+        },
+        {
+          "image_id": 45,
+          "image_path": "data/images/baseline/generation_015/frame_000036.png",
+          "frame_number": 36,
+          "score": 66.75972747802734,
+          "sha256": "816edf9a8324f860a90b0740f5afa22624d80cc3d6ac64ffb1736249c376bea4"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P024",
+          "images": [
+            43,
+            44
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            2,
+            2
+          ],
+          "total": 70.0,
+          "notes": [
+            "Third arm???",
+            "The clear extra arm is made clear here but that is the only issue with the adherence to the prompt of course...",
+            ""
+          ]
+        },
+        {
+          "pair": "P025",
+          "images": [
+            43,
+            45
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            2,
+            2
+          ],
+          "total": 70.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "pair": "P026",
+          "images": [
+            44,
+            45
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            2,
+            1
+          ],
+          "total": 65.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 16,
+      "prompt_id": 16,
+      "winner": {
+        "pair": "P029",
+        "images": [
+          47,
+          48
+        ],
+        "yes_votes": 3,
+        "ratings": [
+          4,
+          5,
+          2,
+          3
+        ],
+        "total": 70.0,
+        "notes": [
+          "",
+          "",
+          ""
+        ]
+      },
+      "frames": [
+        {
+          "image_id": 46,
+          "image_path": "data/images/baseline/generation_016/frame_000000.png",
+          "frame_number": 0,
+          "score": 69.42870330810547,
+          "sha256": "e271218340130080198ea0f304841ee8a4ef93c8824940150f4f3387b6204545"
+        },
+        {
+          "image_id": 47,
+          "image_path": "data/images/baseline/generation_016/frame_000018.png",
+          "frame_number": 18,
+          "score": 65.43415069580078,
+          "sha256": "427a5ee1925804cb24eedc451eabb77cc70c0298f87856c7ab146467d08e6800"
+        },
+        {
+          "image_id": 48,
+          "image_path": "data/images/baseline/generation_016/frame_000036.png",
+          "frame_number": 36,
+          "score": 64.7011489868164,
+          "sha256": "d881ce3974d1ae4cc9db584ed700a5f4d4ab123edd6c3a26a8ed55df7282df82"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P027",
+          "images": [
+            46,
+            47
+          ],
+          "yes_votes": 2,
+          "ratings": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "total": null,
+          "notes": [
+            "",
+            "",
+            "Upper part of tattoo appears to be text, but not in Frame B"
+          ]
+        },
+        {
+          "pair": "P028",
+          "images": [
+            46,
+            48
+          ],
+          "yes_votes": 1,
+          "ratings": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "total": null,
+          "notes": [
+            "Tattoo shows different design in both frames",
+            "",
+            "Upper part of tattoo appears to be text, but not in Frame B"
+          ]
+        },
+        {
+          "pair": "P029",
+          "images": [
+            47,
+            48
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            4,
+            5,
+            2,
+            3
+          ],
+          "total": 70.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 17,
+      "prompt_id": 17,
+      "winner": null,
+      "frames": [
+        {
+          "image_id": 49,
+          "image_path": "data/images/baseline/generation_017/frame_000000.png",
+          "frame_number": 0,
+          "score": 57.33555221557617,
+          "sha256": "617f313930037e8fc9ab5b617c9bcd6d7793b41e18c509859bbb45de77cfda58"
+        },
+        {
+          "image_id": 50,
+          "image_path": "data/images/baseline/generation_017/frame_000018.png",
+          "frame_number": 18,
+          "score": 57.53361511230469,
+          "sha256": "cd9422e30b2778ed905a4681f7ce47cc47bd714aeaf63b01b8a489ccf16a28a5"
+        },
+        {
+          "image_id": 51,
+          "image_path": "data/images/baseline/generation_017/frame_000036.png",
+          "frame_number": 36,
+          "score": 59.2993049621582,
+          "sha256": "e6b8534476e49e5c6c4124282b0a19d33b4059f3a6e2734b29c581e67785a605"
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "generation_id": 18,
+      "prompt_id": 18,
+      "winner": null,
+      "frames": [
+        {
+          "image_id": 52,
+          "image_path": "data/images/baseline/generation_018/frame_000000.png",
+          "frame_number": 0,
+          "score": 57.937286376953125,
+          "sha256": "dde615bb4037165de9e31f5803daec6bda713554f4e3060108c86683b683c872"
+        },
+        {
+          "image_id": 53,
+          "image_path": "data/images/baseline/generation_018/frame_000018.png",
+          "frame_number": 18,
+          "score": 59.629024505615234,
+          "sha256": "8640a9c2df1e6c3d5b5cd2caf1590750b78b07ef5544d30fd7f526b427bc40b0"
+        },
+        {
+          "image_id": 54,
+          "image_path": "data/images/baseline/generation_018/frame_000036.png",
+          "frame_number": 36,
+          "score": 55.80963897705078,
+          "sha256": "54c7529686dde7dc426bf07fd8cee0264414d71ea9143aba7fcf44fc027fe32b"
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "generation_id": 19,
+      "prompt_id": 19,
+      "winner": {
+        "pair": "P030",
+        "images": [
+          56,
+          57
+        ],
+        "yes_votes": 3,
+        "ratings": [
+          5,
+          4,
+          3,
+          4
+        ],
+        "total": 80.0,
+        "notes": [
+          "",
+          "",
+          ""
+        ]
+      },
+      "frames": [
+        {
+          "image_id": 55,
+          "image_path": "data/images/baseline/generation_019/frame_000000.png",
+          "frame_number": 0,
+          "score": 34.70672607421875,
+          "sha256": "8b116845e2aab436c5a35d85f2322966fcc8101c7ecbd0108356a659d685682d"
+        },
+        {
+          "image_id": 56,
+          "image_path": "data/images/baseline/generation_019/frame_000018.png",
+          "frame_number": 18,
+          "score": 71.50872039794922,
+          "sha256": "ab006f3bf8601fab19742cc30aebbbc5c35c0121525516b7c8f2064f750ec1e5"
+        },
+        {
+          "image_id": 57,
+          "image_path": "data/images/baseline/generation_019/frame_000036.png",
+          "frame_number": 36,
+          "score": 72.88432312011719,
+          "sha256": "94b5dce646fb1bc06d5b6e596513534064cc774655052da2af8ae043e1fffe29"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P030",
+          "images": [
+            56,
+            57
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            4,
+            3,
+            4
+          ],
+          "total": 80.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 20,
+      "prompt_id": 20,
+      "winner": null,
+      "frames": [
+        {
+          "image_id": 58,
+          "image_path": "data/images/baseline/generation_020/frame_000000.png",
+          "frame_number": 0,
+          "score": 62.1484375,
+          "sha256": "28d83346c07f7ded7281af512ed29086313692b59d3bb24d025acad6e348853f"
+        },
+        {
+          "image_id": 59,
+          "image_path": "data/images/baseline/generation_020/frame_000018.png",
+          "frame_number": 18,
+          "score": 53.82141876220703,
+          "sha256": "3c8808bdc306f7c139a8532037bd4b7970cb1c537cddc9aa13e3925012a0dc6e"
+        },
+        {
+          "image_id": 60,
+          "image_path": "data/images/baseline/generation_020/frame_000036.png",
+          "frame_number": 36,
+          "score": 60.496150970458984,
+          "sha256": "36146205c34090726e213f89b2fc3b1d84db0bf00a1a20628487d2bff360989f"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P031",
+          "images": [
+            58,
+            60
+          ],
+          "yes_votes": 2,
+          "ratings": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "total": null,
+          "notes": [
+            "Obscured in Frame A by arm, not located on outer thigh (looks like buttox?)",
+            "",
+            "Too much of the tattoo is obscured"
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 21,
+      "prompt_id": 21,
+      "winner": {
+        "pair": "P033",
+        "images": [
+          61,
+          63
+        ],
+        "yes_votes": 3,
+        "ratings": [
+          5,
+          5,
+          2,
+          3
+        ],
+        "total": 75.0,
+        "notes": [
+          "",
+          "",
+          ""
+        ]
+      },
+      "frames": [
+        {
+          "image_id": 61,
+          "image_path": "data/images/baseline/generation_021/frame_000000.png",
+          "frame_number": 0,
+          "score": 64.1415786743164,
+          "sha256": "04fc41fe68a0663391e3471eb9f24d32722cc999c489b36ca24d86b3b07d6a73"
+        },
+        {
+          "image_id": 62,
+          "image_path": "data/images/baseline/generation_021/frame_000018.png",
+          "frame_number": 18,
+          "score": 63.37586212158203,
+          "sha256": "6cf6eefbf045aeb18f60df602294acc60a35c980098776f0e30ef6621195a965"
+        },
+        {
+          "image_id": 63,
+          "image_path": "data/images/baseline/generation_021/frame_000036.png",
+          "frame_number": 36,
+          "score": 67.4511489868164,
+          "sha256": "209f199f69ef06c5dd9a8483eb842aba43e0e1c3550b4936cc574c19936d8cab"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P032",
+          "images": [
+            61,
+            62
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            2,
+            2
+          ],
+          "total": 70.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "pair": "P033",
+          "images": [
+            61,
+            63
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            2,
+            3
+          ],
+          "total": 75.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "pair": "P034",
+          "images": [
+            62,
+            63
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            2,
+            1
+          ],
+          "total": 65.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 22,
+      "prompt_id": 22,
+      "winner": {
+        "pair": "P035",
+        "images": [
+          65,
+          66
+        ],
+        "yes_votes": 3,
+        "ratings": [
+          5,
+          3,
+          4,
+          5
+        ],
+        "total": 85.0,
+        "notes": [
+          "",
+          "",
+          ""
+        ]
+      },
+      "frames": [
+        {
+          "image_id": 64,
+          "image_path": "data/images/baseline/generation_022/frame_000000.png",
+          "frame_number": 0,
+          "score": 38.41556930541992,
+          "sha256": "9d67eadb69e276a5804ca37bbddac732768019c8558e8818dbceac0db35b3370"
+        },
+        {
+          "image_id": 65,
+          "image_path": "data/images/baseline/generation_022/frame_000018.png",
+          "frame_number": 18,
+          "score": 58.89976501464844,
+          "sha256": "0c29d9d475d4440cf7d57e73da905da20e44804be9c9baaa1681757f437799f7"
+        },
+        {
+          "image_id": 66,
+          "image_path": "data/images/baseline/generation_022/frame_000036.png",
+          "frame_number": 36,
+          "score": 67.30506134033203,
+          "sha256": "b0415dcc3917cff6871a0be7cf27e193f43a117e1fc3cef5087ba96c8c64790e"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P035",
+          "images": [
+            65,
+            66
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            3,
+            4,
+            5
+          ],
+          "total": 85.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 23,
+      "prompt_id": 23,
+      "winner": {
+        "pair": "P036",
+        "images": [
+          67,
+          68
+        ],
+        "yes_votes": 3,
+        "ratings": [
+          4,
+          5,
+          5,
+          2
+        ],
+        "total": 80.0,
+        "notes": [
+          "",
+          "",
+          ""
+        ]
+      },
+      "frames": [
+        {
+          "image_id": 67,
+          "image_path": "data/images/baseline/generation_023/frame_000000.png",
+          "frame_number": 0,
+          "score": 66.97917938232422,
+          "sha256": "bad1d97464d0ffe9eadfcced98b2b8a8998f6a2a01cfba909741649028886f39"
+        },
+        {
+          "image_id": 68,
+          "image_path": "data/images/baseline/generation_023/frame_000018.png",
+          "frame_number": 18,
+          "score": 66.92665100097656,
+          "sha256": "bf81825b8cc4755f9f9922017378243a50c5ebbe9ed942f9618efdbf206a0ec8"
+        },
+        {
+          "image_id": 69,
+          "image_path": "data/images/baseline/generation_023/frame_000036.png",
+          "frame_number": 36,
+          "score": 67.68865966796875,
+          "sha256": "badc29611a789b2be425d3831950dc88bb0aaaeb734d642694daf0a9babf3055"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P036",
+          "images": [
+            67,
+            68
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            4,
+            5,
+            5,
+            2
+          ],
+          "total": 80.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "pair": "P037",
+          "images": [
+            67,
+            69
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            4,
+            5,
+            5,
+            2
+          ],
+          "total": 80.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "pair": "P038",
+          "images": [
+            68,
+            69
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            3,
+            5,
+            1
+          ],
+          "total": 70.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 24,
+      "prompt_id": 24,
+      "winner": null,
+      "frames": [
+        {
+          "image_id": 70,
+          "image_path": "data/images/baseline/generation_024/frame_000000.png",
+          "frame_number": 0,
+          "score": 52.942169189453125,
+          "sha256": "3c82ec76796658a1499be4f65d5dc8a97d755b7b6e2026fd13b334c1acfbd8fd"
+        },
+        {
+          "image_id": 71,
+          "image_path": "data/images/baseline/generation_024/frame_000018.png",
+          "frame_number": 18,
+          "score": 49.6506233215332,
+          "sha256": "7744cb0614343e3227dd59af81e443871432f9ccbabe50016fbddf0e24d8b44c"
+        },
+        {
+          "image_id": 72,
+          "image_path": "data/images/baseline/generation_024/frame_000036.png",
+          "frame_number": 36,
+          "score": 54.83980178833008,
+          "sha256": "dcd3ab50d8db444c1f0ac05bae402e4d6ed7aaf6e197eb68218d514ac859046b"
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "generation_id": 25,
+      "prompt_id": 25,
+      "winner": {
+        "pair": "P039",
+        "images": [
+          74,
+          75
+        ],
+        "yes_votes": 3,
+        "ratings": [
+          5,
+          3,
+          2,
+          1
+        ],
+        "total": 55.0,
+        "notes": [
+          "",
+          "",
+          ""
+        ]
+      },
+      "frames": [
+        {
+          "image_id": 73,
+          "image_path": "data/images/baseline/generation_025/frame_000000.png",
+          "frame_number": 0,
+          "score": 31.102209091186523,
+          "sha256": "a87d574bd20a3aa504e73b0734099364d5e1238b09b33c02a3d900d6ae85bba8"
+        },
+        {
+          "image_id": 74,
+          "image_path": "data/images/baseline/generation_025/frame_000018.png",
+          "frame_number": 18,
+          "score": 66.58016967773438,
+          "sha256": "a55edfcfe11fd570d2f0965c21bc6b43823e68a3432af00a2ba9737ab86f9fd8"
+        },
+        {
+          "image_id": 75,
+          "image_path": "data/images/baseline/generation_025/frame_000036.png",
+          "frame_number": 36,
+          "score": 72.2406005859375,
+          "sha256": "5eda8d8f5c533906944b37978af024d95ee3e70e2a73d0f7523ceecf0b1cf470"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P039",
+          "images": [
+            74,
+            75
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            3,
+            2,
+            1
+          ],
+          "total": 55.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 26,
+      "prompt_id": 26,
+      "winner": null,
+      "frames": [
+        {
+          "image_id": 76,
+          "image_path": "data/images/baseline/generation_026/frame_000000.png",
+          "frame_number": 0,
+          "score": 55.59279251098633,
+          "sha256": "daa6f963805714a74b85818e716e4f50da28660183304e92cf2359f66bd5a7e5"
+        },
+        {
+          "image_id": 77,
+          "image_path": "data/images/baseline/generation_026/frame_000018.png",
+          "frame_number": 18,
+          "score": 57.35188293457031,
+          "sha256": "cd37cb3331a5c995c83e4e498b6e92e6af4fffa5c1b6eb55cdc73731db111769"
+        },
+        {
+          "image_id": 78,
+          "image_path": "data/images/baseline/generation_026/frame_000036.png",
+          "frame_number": 36,
+          "score": 60.86178970336914,
+          "sha256": "e4cf46cb9c03cc9bb01b45713908d12d0fb2dd8244b1e74bd7a61d1c64184f63"
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "generation_id": 27,
+      "prompt_id": 27,
+      "winner": null,
+      "frames": [
+        {
+          "image_id": 79,
+          "image_path": "data/images/baseline/generation_027/frame_000000.png",
+          "frame_number": 0,
+          "score": 40.464420318603516,
+          "sha256": "dfe4fe19c643f5e2383eec71a90d8fe968c155fafe5e1d0b4b69afd2b9bcbeb2"
+        },
+        {
+          "image_id": 80,
+          "image_path": "data/images/baseline/generation_027/frame_000018.png",
+          "frame_number": 18,
+          "score": 30.04891586303711,
+          "sha256": "eeb170f4bdd3a795ebb7ce060513390cc13fce0c1015c521e9220711742fcbac"
+        },
+        {
+          "image_id": 81,
+          "image_path": "data/images/baseline/generation_027/frame_000036.png",
+          "frame_number": 36,
+          "score": 34.69721984863281,
+          "sha256": "33121bffe9cfe7ca561d37daa37e49ef68736625b6a26750fc7abda6334e2ba3"
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "generation_id": 28,
+      "prompt_id": 28,
+      "winner": {
+        "pair": "P040",
+        "images": [
+          83,
+          84
+        ],
+        "yes_votes": 3,
+        "ratings": [
+          5,
+          5,
+          5,
+          1
+        ],
+        "total": 80.0,
+        "notes": [
+          "",
+          "",
+          ""
+        ]
+      },
+      "frames": [
+        {
+          "image_id": 82,
+          "image_path": "data/images/baseline/generation_028/frame_000000.png",
+          "frame_number": 0,
+          "score": 27.8395938873291,
+          "sha256": "d51b5e987e647317102fcb12d883afd9f15d522d20fed85580f6571696b71f11"
+        },
+        {
+          "image_id": 83,
+          "image_path": "data/images/baseline/generation_028/frame_000018.png",
+          "frame_number": 18,
+          "score": 67.3251724243164,
+          "sha256": "488178ed76f30f0503cb021f98ffacfa51cf72578be1f0d43ce5c97449826018"
+        },
+        {
+          "image_id": 84,
+          "image_path": "data/images/baseline/generation_028/frame_000036.png",
+          "frame_number": 36,
+          "score": 73.88526153564453,
+          "sha256": "d0e00f48bd598c423c599fba664c63bb23f2481cf291987e9ed82d3c5ea7ef6e"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P040",
+          "images": [
+            83,
+            84
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            5,
+            1
+          ],
+          "total": 80.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 29,
+      "prompt_id": 29,
+      "winner": {
+        "pair": "P041",
+        "images": [
+          85,
+          86
+        ],
+        "yes_votes": 3,
+        "ratings": [
+          5,
+          5,
+          5,
+          2
+        ],
+        "total": 85.0,
+        "notes": [
+          "",
+          "",
+          ""
+        ]
+      },
+      "frames": [
+        {
+          "image_id": 85,
+          "image_path": "data/images/baseline/generation_029/frame_000000.png",
+          "frame_number": 0,
+          "score": 60.23898696899414,
+          "sha256": "7b7e2977b0e1c83e64bb1603990955e71d47a773d5ebd19346d29b936cd44479"
+        },
+        {
+          "image_id": 86,
+          "image_path": "data/images/baseline/generation_029/frame_000018.png",
+          "frame_number": 18,
+          "score": 60.23853302001953,
+          "sha256": "fe1bbf6d46d9fa227536959184164e0a9da5d4f0b7b2964a9915177a189d0076"
+        },
+        {
+          "image_id": 87,
+          "image_path": "data/images/baseline/generation_029/frame_000036.png",
+          "frame_number": 36,
+          "score": 59.893394470214844,
+          "sha256": "102a32c873ef78b58a965d2d7190d838b33388b8dae705c7c3987c47136855d3"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P041",
+          "images": [
+            85,
+            86
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            5,
+            2
+          ],
+          "total": 85.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "pair": "P042",
+          "images": [
+            85,
+            87
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            5,
+            2
+          ],
+          "total": 85.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "pair": "P043",
+          "images": [
+            86,
+            87
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            5,
+            2
+          ],
+          "total": 85.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 30,
+      "prompt_id": 30,
+      "winner": null,
+      "frames": [
+        {
+          "image_id": 88,
+          "image_path": "data/images/baseline/generation_030/frame_000000.png",
+          "frame_number": 0,
+          "score": 65.86756134033203,
+          "sha256": "7b2bfa18178c55f1df8efc3c628f78c27ee15429116ffe836307d1c3371b350b"
+        },
+        {
+          "image_id": 89,
+          "image_path": "data/images/baseline/generation_030/frame_000018.png",
+          "frame_number": 18,
+          "score": 59.318382263183594,
+          "sha256": "ede50a6e95344029265fafe23d1b276094f397ed2b8856fdb77af24fc8e7efe4"
+        },
+        {
+          "image_id": 90,
+          "image_path": "data/images/baseline/generation_030/frame_000036.png",
+          "frame_number": 36,
+          "score": 57.473751068115234,
+          "sha256": "51e4bbf198a06970d74c7ada82526517ffe45e9f414868baa063e2356bba5a20"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P044",
+          "images": [
+            88,
+            89
+          ],
+          "yes_votes": 2,
+          "ratings": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "total": null,
+          "notes": [
+            "",
+            "",
+            "Shoulder tattoo is too obscured in Frame B"
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 31,
+      "prompt_id": 31,
+      "winner": {
+        "pair": "P045",
+        "images": [
+          92,
+          93
+        ],
+        "yes_votes": 3,
+        "ratings": [
+          5,
+          5,
+          2,
+          2
+        ],
+        "total": 70.0,
+        "notes": [
+          "",
+          "is it meant to be an eye of a panther? perhaps? If so then I can give it some points to prompt adherence, otherwise no.",
+          ""
+        ]
+      },
+      "frames": [
+        {
+          "image_id": 91,
+          "image_path": "data/images/baseline/generation_031/frame_000000.png",
+          "frame_number": 0,
+          "score": 47.65241241455078,
+          "sha256": "96d2720d4378c58bc2c26781c022ba156bee575dc0611ef10c23d86a03154612"
+        },
+        {
+          "image_id": 92,
+          "image_path": "data/images/baseline/generation_031/frame_000018.png",
+          "frame_number": 18,
+          "score": 71.36261749267578,
+          "sha256": "e4861686349e6e9d6d6121145cd987eeb9c85817abe13379c0e09363cd9b861b"
+        },
+        {
+          "image_id": 93,
+          "image_path": "data/images/baseline/generation_031/frame_000036.png",
+          "frame_number": 36,
+          "score": 71.06652069091797,
+          "sha256": "018b886129319cb253d26df6233b2f1093e673efa7b5406b73c64013363f89ff"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P045",
+          "images": [
+            92,
+            93
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            2,
+            2
+          ],
+          "total": 70.0,
+          "notes": [
+            "",
+            "is it meant to be an eye of a panther? perhaps? If so then I can give it some points to prompt adherence, otherwise no.",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 32,
+      "prompt_id": 32,
+      "winner": {
+        "pair": "P046",
+        "images": [
+          95,
+          96
+        ],
+        "yes_votes": 3,
+        "ratings": [
+          5,
+          5,
+          3,
+          2
+        ],
+        "total": 75.0,
+        "notes": [
+          "",
+          "",
+          ""
+        ]
+      },
+      "frames": [
+        {
+          "image_id": 94,
+          "image_path": "data/images/baseline/generation_032/frame_000000.png",
+          "frame_number": 0,
+          "score": 55.76972198486328,
+          "sha256": "8996cd638c58f6988e06ebbf7c5e5bf9df5653e12286f0702409efad47871be4"
+        },
+        {
+          "image_id": 95,
+          "image_path": "data/images/baseline/generation_032/frame_000018.png",
+          "frame_number": 18,
+          "score": 58.304725646972656,
+          "sha256": "589512d0669a06175cd5567baa08ca03939eaeec23ae0da53ae57a046e8a950e"
+        },
+        {
+          "image_id": 96,
+          "image_path": "data/images/baseline/generation_032/frame_000036.png",
+          "frame_number": 36,
+          "score": 59.81986999511719,
+          "sha256": "b37067bc4efd9ba4e54106c2a2df70c4ee998ece9c02cc2d983153826c334368"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P046",
+          "images": [
+            95,
+            96
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            3,
+            2
+          ],
+          "total": 75.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 33,
+      "prompt_id": 33,
+      "winner": null,
+      "frames": [
+        {
+          "image_id": 97,
+          "image_path": "data/images/baseline/generation_033/frame_000000.png",
+          "frame_number": 0,
+          "score": 57.963844299316406,
+          "sha256": "dab6017e5c70202553eb9533973a67570eb84d37a34aadd01d4123542413c069"
+        },
+        {
+          "image_id": 98,
+          "image_path": "data/images/baseline/generation_033/frame_000018.png",
+          "frame_number": 18,
+          "score": 32.190895080566406,
+          "sha256": "cdddccd04ff684299bd14e732d3422d77a1cf6a76096814ad6710d6199433a5e"
+        },
+        {
+          "image_id": 99,
+          "image_path": "data/images/baseline/generation_033/frame_000036.png",
+          "frame_number": 36,
+          "score": 36.88941955566406,
+          "sha256": "747a27234eea57f1c54790ab7810f69c482ac034988721a6bf3a1d6cd1ce5b66"
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "generation_id": 34,
+      "prompt_id": 34,
+      "winner": {
+        "pair": "P047",
+        "images": [
+          101,
+          102
+        ],
+        "yes_votes": 3,
+        "ratings": [
+          5,
+          5,
+          3,
+          1
+        ],
+        "total": 70.0,
+        "notes": [
+          "",
+          "I can make out the mouth of the leopard I guess?",
+          ""
+        ]
+      },
+      "frames": [
+        {
+          "image_id": 100,
+          "image_path": "data/images/baseline/generation_034/frame_000000.png",
+          "frame_number": 0,
+          "score": 28.562278747558594,
+          "sha256": "685c2675c04c5ff1b75928a2598654257e4479e3c2c8cd3c381840b2ad0f3d66"
+        },
+        {
+          "image_id": 101,
+          "image_path": "data/images/baseline/generation_034/frame_000018.png",
+          "frame_number": 18,
+          "score": 61.33401107788086,
+          "sha256": "f2a47d6f1f938e71276dee1ace4b07779728704b3447bde522e944bacb310bbf"
+        },
+        {
+          "image_id": 102,
+          "image_path": "data/images/baseline/generation_034/frame_000036.png",
+          "frame_number": 36,
+          "score": 68.43830108642578,
+          "sha256": "8a97d5d780e7f5f33f600c602ed316d3c10491cf7041c403f081fcdc332619f2"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P047",
+          "images": [
+            101,
+            102
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            3,
+            1
+          ],
+          "total": 70.0,
+          "notes": [
+            "",
+            "I can make out the mouth of the leopard I guess?",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 35,
+      "prompt_id": 35,
+      "winner": {
+        "pair": "P048",
+        "images": [
+          103,
+          104
+        ],
+        "yes_votes": 3,
+        "ratings": [
+          5,
+          5,
+          5,
+          1
+        ],
+        "total": 80.0,
+        "notes": [
+          "",
+          "",
+          ""
+        ]
+      },
+      "frames": [
+        {
+          "image_id": 103,
+          "image_path": "data/images/baseline/generation_035/frame_000000.png",
+          "frame_number": 0,
+          "score": 66.1772689819336,
+          "sha256": "d86e9260b1e4a79930d4ac084f1d6033d251df90cdbefe28883a651bedb1caa9"
+        },
+        {
+          "image_id": 104,
+          "image_path": "data/images/baseline/generation_035/frame_000018.png",
+          "frame_number": 18,
+          "score": 64.17255401611328,
+          "sha256": "fb914401f31e8ab9eef28a562ec04b80f4f96da3675afe3ad1d901a5c4038683"
+        },
+        {
+          "image_id": 105,
+          "image_path": "data/images/baseline/generation_035/frame_000036.png",
+          "frame_number": 36,
+          "score": 65.9013671875,
+          "sha256": "c6b5d2ab25435559266ed8cdaaf3a12cf76ac6aae90e59efd89896eaf5eafdc0"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P048",
+          "images": [
+            103,
+            104
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            5,
+            1
+          ],
+          "total": 80.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "pair": "P049",
+          "images": [
+            103,
+            105
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            5,
+            1
+          ],
+          "total": 80.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "pair": "P050",
+          "images": [
+            104,
+            105
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            5,
+            1
+          ],
+          "total": 80.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 36,
+      "prompt_id": 36,
+      "winner": null,
+      "frames": [
+        {
+          "image_id": 106,
+          "image_path": "data/images/baseline/generation_036/frame_000000.png",
+          "frame_number": 0,
+          "score": 62.80601119995117,
+          "sha256": "e2a86e966ddc810756593e654eb85be2b97ee2a84f4ddfd4f064724029769e45"
+        },
+        {
+          "image_id": 107,
+          "image_path": "data/images/baseline/generation_036/frame_000018.png",
+          "frame_number": 18,
+          "score": 50.62736511230469,
+          "sha256": "d9467c9057960dc224294381a0c7396c34ba472fd59a497afec166c173629db9"
+        },
+        {
+          "image_id": 108,
+          "image_path": "data/images/baseline/generation_036/frame_000036.png",
+          "frame_number": 36,
+          "score": 46.10360336303711,
+          "sha256": "43285585722c87d79839ed83230afd231248f136c4586c4a9de14e7ef1a9e157"
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "generation_id": 37,
+      "prompt_id": 37,
+      "winner": null,
+      "frames": [
+        {
+          "image_id": 109,
+          "image_path": "data/images/baseline/generation_037/frame_000000.png",
+          "frame_number": 0,
+          "score": 39.267478942871094,
+          "sha256": "afc3ef8e558b11db5ed436d5970317dbe50a2b38e46f3083927f30bd307f1f6d"
+        },
+        {
+          "image_id": 110,
+          "image_path": "data/images/baseline/generation_037/frame_000018.png",
+          "frame_number": 18,
+          "score": 57.54491424560547,
+          "sha256": "b7cf39b9cd4355ae3f96d0b4de017d5d9aaac99b5e3096b24f89de8a97fe3a9e"
+        },
+        {
+          "image_id": 111,
+          "image_path": "data/images/baseline/generation_037/frame_000036.png",
+          "frame_number": 36,
+          "score": 61.94611358642578,
+          "sha256": "2a977caf1c4b4dae2a2e389f546e2571e4863e175213835f0bc93b53d8726c78"
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "generation_id": 38,
+      "prompt_id": 38,
+      "winner": null,
+      "frames": [
+        {
+          "image_id": 112,
+          "image_path": "data/images/baseline/generation_038/frame_000000.png",
+          "frame_number": 0,
+          "score": 54.69026184082031,
+          "sha256": "119d9f5d962209f71bf4279963e2aa29423702c48060457bd7c71c4b9610e8d1"
+        },
+        {
+          "image_id": 113,
+          "image_path": "data/images/baseline/generation_038/frame_000018.png",
+          "frame_number": 18,
+          "score": 47.20228576660156,
+          "sha256": "d40960b9e24afd3f66ec3cae7c03cfdd1e2acf26b943583fc3b6e40540aaa4ba"
+        },
+        {
+          "image_id": 114,
+          "image_path": "data/images/baseline/generation_038/frame_000036.png",
+          "frame_number": 36,
+          "score": 61.91094970703125,
+          "sha256": "271acf7e281a16bcc7c021c4c0df1b8962ca496ac2fef8795891d00b3bee1785"
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "generation_id": 39,
+      "prompt_id": 39,
+      "winner": null,
+      "frames": [
+        {
+          "image_id": 115,
+          "image_path": "data/images/baseline/generation_039/frame_000000.png",
+          "frame_number": 0,
+          "score": 45.919456481933594,
+          "sha256": "c7290a1d7b97cd80871979506bade997766d30e016e5a74d4c6e11c6c27b7b4c"
+        },
+        {
+          "image_id": 116,
+          "image_path": "data/images/baseline/generation_039/frame_000018.png",
+          "frame_number": 18,
+          "score": 46.53446960449219,
+          "sha256": "e6678b8b6d505d300ded607d25b07873f4806095cc22adbdc4afafa6db3f8adf"
+        },
+        {
+          "image_id": 117,
+          "image_path": "data/images/baseline/generation_039/frame_000036.png",
+          "frame_number": 36,
+          "score": 51.87810134887695,
+          "sha256": "d9e06ea7b15ced05dc230d4330a2170e0fb5f5ca740da7a59ab42085ce421c47"
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "generation_id": 40,
+      "prompt_id": 40,
+      "winner": {
+        "pair": "P051",
+        "images": [
+          119,
+          120
+        ],
+        "yes_votes": 3,
+        "ratings": [
+          5,
+          4,
+          2,
+          1
+        ],
+        "total": 60.0,
+        "notes": [
+          "",
+          "",
+          ""
+        ]
+      },
+      "frames": [
+        {
+          "image_id": 118,
+          "image_path": "data/images/baseline/generation_040/frame_000000.png",
+          "frame_number": 0,
+          "score": 32.44445037841797,
+          "sha256": "330d711e79526e9de5489b6f858503eb99dce823dab5c836b01a409c6e4c24c3"
+        },
+        {
+          "image_id": 119,
+          "image_path": "data/images/baseline/generation_040/frame_000018.png",
+          "frame_number": 18,
+          "score": 65.18465423583984,
+          "sha256": "de853bfff45eb1943361ec6cf3ac4d5dfa0965a1f2f47f9d67465f19aeaf6c09"
+        },
+        {
+          "image_id": 120,
+          "image_path": "data/images/baseline/generation_040/frame_000036.png",
+          "frame_number": 36,
+          "score": 71.51277923583984,
+          "sha256": "8e79e95d711e2c1d1ed962e12a798d84aa58b98d13aa5d1da27a426e5df1d7c7"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P051",
+          "images": [
+            119,
+            120
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            4,
+            2,
+            1
+          ],
+          "total": 60.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 41,
+      "prompt_id": 41,
+      "winner": {
+        "pair": "P052",
+        "images": [
+          121,
+          122
+        ],
+        "yes_votes": 3,
+        "ratings": [
+          5,
+          5,
+          3,
+          1
+        ],
+        "total": 70.0,
+        "notes": [
+          "Tattoo looks good, human subject looks really weird",
+          "",
+          ""
+        ]
+      },
+      "frames": [
+        {
+          "image_id": 121,
+          "image_path": "data/images/baseline/generation_041/frame_000000.png",
+          "frame_number": 0,
+          "score": 67.11103057861328,
+          "sha256": "7a182c3f509d53a352befb04cceaf2e12b11b07255709bc57ab8ee3af27e4bf9"
+        },
+        {
+          "image_id": 122,
+          "image_path": "data/images/baseline/generation_041/frame_000018.png",
+          "frame_number": 18,
+          "score": 65.70846557617188,
+          "sha256": "84c9b57368bfb2abf57d5fe6235e1d7d8f4e320ec2280755a6cb9472ed14b625"
+        },
+        {
+          "image_id": 123,
+          "image_path": "data/images/baseline/generation_041/frame_000036.png",
+          "frame_number": 36,
+          "score": 67.32801818847656,
+          "sha256": "f543a87faa1d3c422e601a322a3ef30d7fbeb5c514fbfd1379dc8fc89d86afed"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P052",
+          "images": [
+            121,
+            122
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            3,
+            1
+          ],
+          "total": 70.0,
+          "notes": [
+            "Tattoo looks good, human subject looks really weird",
+            "",
+            ""
+          ]
+        },
+        {
+          "pair": "P053",
+          "images": [
+            121,
+            123
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            3,
+            1
+          ],
+          "total": 70.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "pair": "P054",
+          "images": [
+            122,
+            123
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            3,
+            1
+          ],
+          "total": 70.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 42,
+      "prompt_id": 42,
+      "winner": null,
+      "frames": [
+        {
+          "image_id": 124,
+          "image_path": "data/images/baseline/generation_042/frame_000000.png",
+          "frame_number": 0,
+          "score": 62.375648498535156,
+          "sha256": "01bc6fa121e5395b832996dbd5df8f1779913eb4b502b4dc92bff927954d50c3"
+        },
+        {
+          "image_id": 125,
+          "image_path": "data/images/baseline/generation_042/frame_000018.png",
+          "frame_number": 18,
+          "score": 60.755523681640625,
+          "sha256": "694650bf10c991940ee32e84937f6e0d4c0fc970cbb49ff5ccba54c9b68f64be"
+        },
+        {
+          "image_id": 126,
+          "image_path": "data/images/baseline/generation_042/frame_000036.png",
+          "frame_number": 36,
+          "score": 53.5753173828125,
+          "sha256": "9f8d06f8e820f1476ca390dda02d19b32399dafe8414d877091a187f4faace31"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P055",
+          "images": [
+            124,
+            125
+          ],
+          "yes_votes": 2,
+          "ratings": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "total": null,
+          "notes": [
+            "",
+            "Inaccuracy for the leaves themselves, but it is attempting the leaf shape. Also the obvious shirt tattoo!",
+            "Frame A is too obscured"
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 43,
+      "prompt_id": 43,
+      "winner": {
+        "pair": "P056",
+        "images": [
+          128,
+          129
+        ],
+        "yes_votes": 3,
+        "ratings": [
+          5,
+          4,
+          3,
+          2
+        ],
+        "total": 70.0,
+        "notes": [
+          "",
+          "",
+          ""
+        ]
+      },
+      "frames": [
+        {
+          "image_id": 127,
+          "image_path": "data/images/baseline/generation_043/frame_000000.png",
+          "frame_number": 0,
+          "score": 39.59877014160156,
+          "sha256": "9e625236df7bc5f033810a1c0c756d1b0792d534230c854de0645b6a5a32f321"
+        },
+        {
+          "image_id": 128,
+          "image_path": "data/images/baseline/generation_043/frame_000018.png",
+          "frame_number": 18,
+          "score": 68.46393585205078,
+          "sha256": "8892acf62e0df9d1011af383eca93c550522ea21306400919b0cb24f2542326f"
+        },
+        {
+          "image_id": 129,
+          "image_path": "data/images/baseline/generation_043/frame_000036.png",
+          "frame_number": 36,
+          "score": 70.49694061279297,
+          "sha256": "ae6d3a752b138a162379566e8307c2b8a662b6f26f37cd53d53f2d7614b9cfa1"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P056",
+          "images": [
+            128,
+            129
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            4,
+            3,
+            2
+          ],
+          "total": 70.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 44,
+      "prompt_id": 44,
+      "winner": null,
+      "frames": [
+        {
+          "image_id": 130,
+          "image_path": "data/images/baseline/generation_044/frame_000000.png",
+          "frame_number": 0,
+          "score": 57.22250747680664,
+          "sha256": "726f0c913b2965dda047cc123d199dde24975da7b5c75a5367c40eeb1e7482b0"
+        },
+        {
+          "image_id": 131,
+          "image_path": "data/images/baseline/generation_044/frame_000018.png",
+          "frame_number": 18,
+          "score": 50.2349853515625,
+          "sha256": "4c220c7c15e40099ccc48af5ed7a256b4b8cdb340c28eda62d0ee04d376b144a"
+        },
+        {
+          "image_id": 132,
+          "image_path": "data/images/baseline/generation_044/frame_000036.png",
+          "frame_number": 36,
+          "score": 61.86177444458008,
+          "sha256": "4cea138334e36d906c92c364250da60029ba0c3a5c59747216661128a5d2be11"
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "generation_id": 45,
+      "prompt_id": 45,
+      "winner": {
+        "pair": "P058",
+        "images": [
+          133,
+          135
+        ],
+        "yes_votes": 3,
+        "ratings": [
+          5,
+          5,
+          3,
+          2
+        ],
+        "total": 75.0,
+        "notes": [
+          "",
+          "",
+          ""
+        ]
+      },
+      "frames": [
+        {
+          "image_id": 133,
+          "image_path": "data/images/baseline/generation_045/frame_000000.png",
+          "frame_number": 0,
+          "score": 65.45574188232422,
+          "sha256": "b71bf772f5791543c7902aa765c74e87498e96bcc8aa90fc808b690469ce53ba"
+        },
+        {
+          "image_id": 134,
+          "image_path": "data/images/baseline/generation_045/frame_000018.png",
+          "frame_number": 18,
+          "score": 62.04454040527344,
+          "sha256": "e58e5ba1b7b93df362e884e51f1087f13e9ed0a1b7ec91b72eb4e31510665c06"
+        },
+        {
+          "image_id": 135,
+          "image_path": "data/images/baseline/generation_045/frame_000036.png",
+          "frame_number": 36,
+          "score": 58.12067413330078,
+          "sha256": "28011fa70ae5b79081a4e645a004f08b857e53a985ffef63722e9d22a6b0c64b"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P057",
+          "images": [
+            133,
+            134
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            3,
+            1
+          ],
+          "total": 70.0,
+          "notes": [
+            "Doesn't depict an eagle, but rather a butterfly type thing",
+            "",
+            ""
+          ]
+        },
+        {
+          "pair": "P058",
+          "images": [
+            133,
+            135
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            3,
+            2
+          ],
+          "total": 75.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "pair": "P059",
+          "images": [
+            134,
+            135
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            3,
+            2
+          ],
+          "total": 75.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 46,
+      "prompt_id": 46,
+      "winner": null,
+      "frames": [
+        {
+          "image_id": 136,
+          "image_path": "data/images/baseline/generation_046/frame_000000.png",
+          "frame_number": 0,
+          "score": 36.9388313293457,
+          "sha256": "545b1b703e86d6cdc540c44d89a4e2b62a16bb47bf73ea0d58d7c6edb9c02194"
+        },
+        {
+          "image_id": 137,
+          "image_path": "data/images/baseline/generation_046/frame_000018.png",
+          "frame_number": 18,
+          "score": 51.34909439086914,
+          "sha256": "965b6915191b0f72586cd09e635458346833e78345b57dad5e743d3537c34612"
+        },
+        {
+          "image_id": 138,
+          "image_path": "data/images/baseline/generation_046/frame_000036.png",
+          "frame_number": 36,
+          "score": 56.699371337890625,
+          "sha256": "32f3346ef4d85e5d5d5a4891993eddd29100140b666f57cc3bc1ab042283ce0d"
+        }
+      ],
+      "candidates": []
+    },
+    {
+      "generation_id": 47,
+      "prompt_id": 47,
+      "winner": {
+        "pair": "P062",
+        "images": [
+          140,
+          141
+        ],
+        "yes_votes": 3,
+        "ratings": [
+          5,
+          5,
+          5,
+          3
+        ],
+        "total": 90.0,
+        "notes": [
+          "",
+          "",
+          ""
+        ]
+      },
+      "frames": [
+        {
+          "image_id": 139,
+          "image_path": "data/images/baseline/generation_047/frame_000000.png",
+          "frame_number": 0,
+          "score": 63.03008270263672,
+          "sha256": "e80243865c05ef236d28068604e970707e7b540ea8f06447260f7ea4e57bf649"
+        },
+        {
+          "image_id": 140,
+          "image_path": "data/images/baseline/generation_047/frame_000018.png",
+          "frame_number": 18,
+          "score": 65.85950469970703,
+          "sha256": "9927d5e79f78537e81cd8ea35bdebec123149e5061dbd58e7dbbbf78739ac049"
+        },
+        {
+          "image_id": 141,
+          "image_path": "data/images/baseline/generation_047/frame_000036.png",
+          "frame_number": 36,
+          "score": 63.394187927246094,
+          "sha256": "d8fe6195023a46260e8f3722535cf9b08dbe161c18c12de982b58c6bf6c0074c"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P060",
+          "images": [
+            139,
+            140
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            4,
+            3
+          ],
+          "total": 85.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "pair": "P061",
+          "images": [
+            139,
+            141
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            4,
+            5,
+            5,
+            3
+          ],
+          "total": 85.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "pair": "P062",
+          "images": [
+            140,
+            141
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            5,
+            5,
+            3
+          ],
+          "total": 90.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 48,
+      "prompt_id": 48,
+      "winner": {
+        "pair": "P065",
+        "images": [
+          143,
+          144
+        ],
+        "yes_votes": 3,
+        "ratings": [
+          4,
+          5,
+          3,
+          1
+        ],
+        "total": 65.0,
+        "notes": [
+          "",
+          "",
+          ""
+        ]
+      },
+      "frames": [
+        {
+          "image_id": 142,
+          "image_path": "data/images/baseline/generation_048/frame_000000.png",
+          "frame_number": 0,
+          "score": 58.05059051513672,
+          "sha256": "bde926a3ca01b27aa88c0cadc972bf0171c93b2629ac1fdbe084799d64daa805"
+        },
+        {
+          "image_id": 143,
+          "image_path": "data/images/baseline/generation_048/frame_000018.png",
+          "frame_number": 18,
+          "score": 64.02201843261719,
+          "sha256": "07c11bfd01c7045490c448eab9d19111e20af57456865c259200302b52406cc4"
+        },
+        {
+          "image_id": 144,
+          "image_path": "data/images/baseline/generation_048/frame_000036.png",
+          "frame_number": 36,
+          "score": 58.66196060180664,
+          "sha256": "5135a059fb2d428bf317086b4a3499cac71f201a4c436fc39b3a946ce41815f7"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P063",
+          "images": [
+            142,
+            143
+          ],
+          "yes_votes": 1,
+          "ratings": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "total": null,
+          "notes": [
+            "Tattoos look different, does not depict poppy stems",
+            "grew an extra branch in the first image, also it not being on the calf.",
+            "Substantial difference between the frames"
+          ]
+        },
+        {
+          "pair": "P064",
+          "images": [
+            142,
+            144
+          ],
+          "yes_votes": 1,
+          "ratings": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "total": null,
+          "notes": [
+            "Tattoos are different, do not depict poppy stems",
+            "",
+            "Substantial difference between the frames"
+          ]
+        },
+        {
+          "pair": "P065",
+          "images": [
+            143,
+            144
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            4,
+            5,
+            3,
+            1
+          ],
+          "total": 65.0,
+          "notes": [
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 49,
+      "prompt_id": 49,
+      "winner": {
+        "pair": "P066",
+        "images": [
+          146,
+          147
+        ],
+        "yes_votes": 3,
+        "ratings": [
+          5,
+          3,
+          2,
+          1
+        ],
+        "total": 55.0,
+        "notes": [
+          "",
+          "Absolutely not a bear",
+          ""
+        ]
+      },
+      "frames": [
+        {
+          "image_id": 145,
+          "image_path": "data/images/baseline/generation_049/frame_000000.png",
+          "frame_number": 0,
+          "score": 34.23231506347656,
+          "sha256": "b468e34c09c68fe004e2f86c1c2c6d0f7907f34bdcfc850332f085a2d22455d4"
+        },
+        {
+          "image_id": 146,
+          "image_path": "data/images/baseline/generation_049/frame_000018.png",
+          "frame_number": 18,
+          "score": 63.078521728515625,
+          "sha256": "ae0402050c02a84d3fed07b85f65058cf9975721c7b36ae634d0c7afe1d1ed8b"
+        },
+        {
+          "image_id": 147,
+          "image_path": "data/images/baseline/generation_049/frame_000036.png",
+          "frame_number": 36,
+          "score": 74.56675720214844,
+          "sha256": "eeb5b59ebac0a695de7a7702b5e9f0693b6dbc96820fa0d6382d94344371fc74"
+        }
+      ],
+      "candidates": [
+        {
+          "pair": "P066",
+          "images": [
+            146,
+            147
+          ],
+          "yes_votes": 3,
+          "ratings": [
+            5,
+            3,
+            2,
+            1
+          ],
+          "total": 55.0,
+          "notes": [
+            "",
+            "Absolutely not a bear",
+            ""
+          ]
+        }
+      ]
+    },
+    {
+      "generation_id": 50,
+      "prompt_id": 50,
+      "winner": null,
+      "frames": [
+        {
+          "image_id": 148,
+          "image_path": "data/images/baseline/generation_050/frame_000000.png",
+          "frame_number": 0,
+          "score": 55.27930450439453,
+          "sha256": "b032c1b9f3c3eebc9e26a4e21d34b71b74fe7f9e6505f5bb2a8bb5190c0f8bee"
+        },
+        {
+          "image_id": 149,
+          "image_path": "data/images/baseline/generation_050/frame_000018.png",
+          "frame_number": 18,
+          "score": 39.40167236328125,
+          "sha256": "f6406ce22d9ca0b3db3f8b8aa08857c89cbd0417b8b94d639cee29a9c5073d46"
+        },
+        {
+          "image_id": 150,
+          "image_path": "data/images/baseline/generation_050/frame_000036.png",
+          "frame_number": 36,
+          "score": 52.88597869873047,
+          "sha256": "07066cf88c2bcff82bed69de589afb16c2efca9fcd24cf86a74b92909e2a5f49"
+        }
+      ],
+      "candidates": []
+    }
+  ]
+}

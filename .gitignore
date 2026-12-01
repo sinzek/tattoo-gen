@@ -13,21 +13,31 @@ data/videos/baseline/*
 
 data/videos/proposed/*
 !data/videos/proposed/.gitkeep
+!data/videos/proposed/proposed-ltx2-*.mp4
+!data/videos/proposed/proposed-ltx2-*.json
+!data/videos/proposed/plan.json
+!data/videos/proposed/runtime-packages.txt
+!data/videos/proposed/failures.jsonl
 data/videos/duration_test/
+data/videos/guidance_test/
 data/videos/model_selection/*
 !data/videos/model_selection/pilot-*.mp4
 !data/videos/model_selection/pilot-*.json
 
-# Keep bulk dataset exports local.
+# Keep the study's dataset exports.
 data/pairs/*
 !data/pairs/model_selection/
+!data/pairs/baseline/
+!data/pairs/proposed/
 
 # Extracted images
 data/images/baseline/*
 !data/images/baseline/.gitkeep
+!data/images/baseline/generation_*/
 
 data/images/proposed/*
 !data/images/proposed/.gitkeep
+!data/images/proposed/generation_*/
 
 # Notebooks
 noteboooks/.gitkeep
@@ -52,5 +62,17 @@ venv/
 env/
 .env
 
-# Local team-review packets, submissions and reports
-data/review/
+# Share the study records without duplicating the review packet assets.
+data/review/*
+!data/review/baseline-summary.json
+!data/review/proposed-summary.json
+!data/review/baseline-review/
+data/review/baseline-review/*
+!data/review/baseline-review/*-progress.json
+!data/review/baseline-review/*-ratings.json
+!data/review/proposed-review-v2/
+data/review/proposed-review-v2/*
+!data/review/proposed-review-v2/submissions/
+data/review/proposed-review-v2/submissions/*
+!data/review/proposed-review-v2/submissions/*-progress.json
+!data/review/proposed-review-v2/submissions/*-ratings.json

@@ -1,0 +1,886 @@
+{
+  "packet": "98b7a0366367e21bb31146eb0591e2338948a5040e7d8d0fe0705999d86dd683",
+  "reviewer": "Chase",
+  "ratings": {
+    "P001": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 5,
+        "variation": 3
+      },
+      "notes": ""
+    },
+    "P002": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 5,
+        "variation": 3
+      },
+      "notes": ""
+    },
+    "P003": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 5,
+        "variation": 1
+      },
+      "notes": ""
+    },
+    "P004": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 4
+      },
+      "notes": ""
+    },
+    "P005": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 3,
+        "prompt_adherence": 2,
+        "variation": 5
+      },
+      "notes": ""
+    },
+    "P006": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 3,
+        "prompt_adherence": 2,
+        "variation": 5
+      },
+      "notes": ""
+    },
+    "P007": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 3,
+        "prompt_adherence": 2,
+        "variation": 3
+      },
+      "notes": ""
+    },
+    "P008": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 1
+      },
+      "notes": ""
+    },
+    "P009": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 1
+      },
+      "notes": ""
+    },
+    "P010": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 1
+      },
+      "notes": ""
+    },
+    "P011": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 5,
+        "variation": 5
+      },
+      "notes": ""
+    },
+    "P012": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 5,
+        "variation": 5
+      },
+      "notes": ""
+    },
+    "P013": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 5,
+        "variation": 3
+      },
+      "notes": ""
+    },
+    "P014": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 4
+      },
+      "notes": ""
+    },
+    "P015": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 4
+      },
+      "notes": ""
+    },
+    "P016": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 3
+      },
+      "notes": ""
+    },
+    "P017": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 3
+      },
+      "notes": ""
+    },
+    "P018": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 3
+      },
+      "notes": ""
+    },
+    "P019": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 2
+      },
+      "notes": ""
+    },
+    "P020": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 3,
+        "visibility": 4,
+        "prompt_adherence": 3,
+        "variation": 5
+      },
+      "notes": ""
+    },
+    "P021": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 4,
+        "visibility": 4,
+        "prompt_adherence": 3,
+        "variation": 5
+      },
+      "notes": ""
+    },
+    "P022": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 3,
+        "variation": 3
+      },
+      "notes": ""
+    },
+    "P023": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 2
+      },
+      "notes": ""
+    },
+    "P024": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 2
+      },
+      "notes": ""
+    },
+    "P025": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 1
+      },
+      "notes": ""
+    },
+    "P026": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 5
+      },
+      "notes": ""
+    },
+    "P027": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 3,
+        "visibility": 3,
+        "prompt_adherence": 2,
+        "variation": 2
+      },
+      "notes": ""
+    },
+    "P028": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 2,
+        "visibility": 3,
+        "prompt_adherence": 3,
+        "variation": 4
+      },
+      "notes": ""
+    },
+    "P029": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 3,
+        "visibility": 3,
+        "prompt_adherence": 3,
+        "variation": 2
+      },
+      "notes": ""
+    },
+    "P030": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 2
+      },
+      "notes": ""
+    },
+    "P031": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 3,
+        "variation": 2
+      },
+      "notes": ""
+    },
+    "P032": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 3,
+        "variation": 1
+      },
+      "notes": ""
+    },
+    "P033": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 3,
+        "variation": 4
+      },
+      "notes": ""
+    },
+    "P034": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 4
+      },
+      "notes": ""
+    },
+    "P035": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 3
+      },
+      "notes": ""
+    },
+    "P036": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 5,
+        "variation": 5
+      },
+      "notes": ""
+    },
+    "P037": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 5,
+        "variation": 5
+      },
+      "notes": ""
+    },
+    "P038": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 5,
+        "variation": 4
+      },
+      "notes": ""
+    },
+    "P039": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 3,
+        "variation": 2
+      },
+      "notes": ""
+    },
+    "P040": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 3,
+        "variation": 2
+      },
+      "notes": ""
+    },
+    "P041": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 3,
+        "variation": 2
+      },
+      "notes": ""
+    },
+    "P042": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 4
+      },
+      "notes": ""
+    },
+    "P043": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 3
+      },
+      "notes": ""
+    },
+    "P044": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 2
+      },
+      "notes": ""
+    },
+    "P045": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 4,
+        "prompt_adherence": 5,
+        "variation": 4
+      },
+      "notes": ""
+    },
+    "P046": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 2,
+        "variation": 2
+      },
+      "notes": ""
+    },
+    "P047": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 2,
+        "variation": 2
+      },
+      "notes": ""
+    },
+    "P048": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 2,
+        "variation": 1
+      },
+      "notes": ""
+    },
+    "P049": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 5,
+        "variation": 5
+      },
+      "notes": ""
+    },
+    "P050": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 5,
+        "variation": 5
+      },
+      "notes": ""
+    },
+    "P051": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 5,
+        "variation": 4
+      },
+      "notes": ""
+    },
+    "P052": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 5,
+        "variation": 2
+      },
+      "notes": ""
+    },
+    "P053": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 4,
+        "prompt_adherence": 2,
+        "variation": 1
+      },
+      "notes": ""
+    },
+    "P054": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 5,
+        "variation": 2
+      },
+      "notes": ""
+    },
+    "P055": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 5,
+        "variation": 2
+      },
+      "notes": ""
+    },
+    "P056": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 5,
+        "variation": 1
+      },
+      "notes": ""
+    },
+    "P057": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 5
+      },
+      "notes": ""
+    },
+    "P058": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 3,
+        "variation": 3
+      },
+      "notes": ""
+    },
+    "P059": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 5
+      },
+      "notes": ""
+    },
+    "P060": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 5
+      },
+      "notes": ""
+    },
+    "P061": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 2
+      },
+      "notes": ""
+    },
+    "P062": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 2,
+        "variation": 2
+      },
+      "notes": ""
+    },
+    "P063": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 3
+      },
+      "notes": ""
+    },
+    "P064": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 4
+      },
+      "notes": ""
+    },
+    "P065": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 2
+      },
+      "notes": ""
+    },
+    "P066": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 3,
+        "variation": 5
+      },
+      "notes": ""
+    },
+    "P067": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 3
+      },
+      "notes": ""
+    },
+    "P068": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 2,
+        "prompt_adherence": 2,
+        "variation": 1
+      },
+      "notes": ""
+    },
+    "P069": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 2
+      },
+      "notes": ""
+    },
+    "P070": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 3
+      },
+      "notes": ""
+    },
+    "P071": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 2
+      },
+      "notes": ""
+    },
+    "P072": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 4,
+        "prompt_adherence": 5,
+        "variation": 5
+      },
+      "notes": ""
+    },
+    "P073": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 4,
+        "prompt_adherence": 3,
+        "variation": 2
+      },
+      "notes": ""
+    },
+    "P074": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 4,
+        "prompt_adherence": 3,
+        "variation": 4
+      },
+      "notes": ""
+    },
+    "P075": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 4,
+        "prompt_adherence": 3,
+        "variation": 2
+      },
+      "notes": ""
+    },
+    "P076": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 3,
+        "variation": 5
+      },
+      "notes": ""
+    },
+    "P077": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 5,
+        "variation": 3
+      },
+      "notes": ""
+    },
+    "P078": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 5,
+        "variation": 4
+      },
+      "notes": ""
+    },
+    "P079": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 5,
+        "variation": 2
+      },
+      "notes": ""
+    },
+    "P080": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 4,
+        "prompt_adherence": 5,
+        "variation": 1
+      },
+      "notes": ""
+    },
+    "P081": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 3
+      },
+      "notes": ""
+    },
+    "P082": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 5
+      },
+      "notes": ""
+    },
+    "P083": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 2
+      },
+      "notes": ""
+    },
+    "P084": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 3,
+        "variation": 2
+      },
+      "notes": ""
+    },
+    "P085": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 3,
+        "variation": 2
+      },
+      "notes": ""
+    },
+    "P086": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 3,
+        "variation": 1
+      },
+      "notes": ""
+    },
+    "P087": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 2,
+        "variation": 1
+      },
+      "notes": ""
+    },
+    "P088": {
+      "same_tattoo": true,
+      "scores": {
+        "consistency": 5,
+        "visibility": 5,
+        "prompt_adherence": 4,
+        "variation": 5
+      },
+      "notes": ""
+    }
+  }
+}

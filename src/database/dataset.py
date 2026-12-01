@@ -63,15 +63,22 @@ def import_clip(db, sidecar):
     phase = record.get("study_phase")
     if phase is None:
         phase = "model_selection" if prompt_set == "model_selection" else method
-    allowed_phases = ("model_selection", "duration_test") if prompt_set == "model_selection" else (method,)
+    allowed_phases = ("model_selection", "duration_test", "guidance_test") if prompt_set == "model_selection" else (method,)
     if phase not in allowed_phases:
         raise ValueError("Study phase does not match the prompt set and method.")
+    generation_prompt = record.get("generation_prompt_text")
+    if "generation_prompt_text" in record and (
+        phase != "proposed" or not isinstance(generation_prompt, str) or not generation_prompt.strip()
+    ):
+        raise ValueError("Revised generation text must be nonempty and belongs to the proposed phase.")
     destination = ROOT / "data/videos" / phase / source.name
     video_path = destination.relative_to(ROOT).as_posix()
     settings = {
         **record["settings"], "method": method, "prompt_set": prompt_set,
         "source_prompt_id": prompt_number, "video_sha256": video_hash,
     }
+    if generation_prompt is not None:
+        settings["generation_prompt_text"] = generation_prompt
     settings_json = json.dumps(settings, sort_keys=True, allow_nan=False)
     values = (prompt_id, record["model_name"], record["model_version"], seed, settings_json)
     copied = False
@@ -191,6 +198,8 @@ def export_pairs(db, experiment, output, method=None):
                     "scoring_provenance": json.loads(run["provenance_json"]),
                     "review": {key: pair[key] for key in (*CRITERIA, "total_score")},
                 }
+                if "generation_prompt_text" in settings:
+                    entry["generation_prompt_text"] = settings["generation_prompt_text"]
                 manifest.write(json.dumps(entry, ensure_ascii=False) + "\n")
                 count += 1
         if not count:

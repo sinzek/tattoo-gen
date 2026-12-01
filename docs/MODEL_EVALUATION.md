@@ -2,7 +2,7 @@
 
 We selected **LTX-2 19B Dev FP8** for the dataset. In the shared-prompt pilot, it produced a usable pair with the requested rose tattoo. Mochi 1 had no frames above the pilot MUSIQ cutoff, and Cosmos3 Nano produced a usable pair on a different prompt after its guardrail rejected the rose prompt. The LTX-2 recipe also ran on a Colab L4.
 
-This report records the shortlist evidence and the three model-selection runs. The 49-frame duration decision, 50-prompt baseline, and three-reviewer dataset process are documented in the [study workflow](../README_proposed.md).
+This report records the shortlist evidence and the three model-selection runs. The 49-frame duration decision, 50-prompt baseline, and three-reviewer dataset process are documented in the [study workflow](../README_STUDY.md).
 
 ## Published evidence
 

@@ -1,0 +1,43 @@
+{
+  "prompt_id": 44,
+  "prompt_text": "Generate a video of a androgynous-presenting adult aged 60+ with light skin and a athletic build, wearing a tank top with straps clear of the tattoo and pants. A aged, medium, black-and-gray linework tattoo depicting nebula is located on the outer shoulder. The subject is standing and slowly rotates the torso through a small angle in an indoor setting under bright lighting. Capture a medium front view with focus primarily on the tattoo. Let a hand briefly overlap a small edge of the tattoo, leaving most of the design visible and identifiable. Keep clothing clear of the design, orient the tattooed surface toward the camera, and retain enough detail for tattoo recognition even in dim or full-body views.",
+  "seed": 42,
+  "generation_prompt_text": "Generate a video of a androgynous-presenting adult aged 60+ with light skin and a athletic build, wearing a tank top with straps clear of the tattoo and pants. A aged, medium, black-and-gray linework tattoo depicting a nebula shown as an irregular cloud of sweeping filaments, with a dense central knot and a few pinprick stars is located on the outer shoulder. The subject is standing and slowly rotates the torso through a small angle in an indoor setting under bright lighting. Capture a medium front view with focus primarily on the tattoo. Let a hand briefly overlap a small edge of the tattoo, leaving most of the design visible and identifiable. Keep clothing clear of the tattoo and orient the tattooed surface toward the camera. Use a locked-off camera and a fixed focal length. Hold the specified framing and steady scene exposure from the first frame to the last. Begin and end on a fully exposed view of the scene in one continuous shot.",
+  "study_phase": "proposed",
+  "prompt_set": "dataset",
+  "model_version": "Lightricks/LTX-2@dfcc2108383fe1aaa0584bdf55d368a4bdadd90c",
+  "method": "proposed",
+  "model_name": "LTX-2",
+  "video_sha256": "ead618b03f5a8c34b9123dbdf0399af34eb7e606a8fbc73f25f22faaad18a255",
+  "settings": {
+    "height": 512,
+    "width": 768,
+    "fps": 24,
+    "steps": 40,
+    "guidance": 3.0,
+    "audio_guidance": 7.0,
+    "stg_layers": [
+      29
+    ],
+    "stg_scale": 1.0,
+    "rescale": 0.7,
+    "modality_scale": 3.0,
+    "negative_prompt": "",
+    "prompt_enhancement": false,
+    "pipeline": "native_one_stage_fp8",
+    "precision": "bf16",
+    "quantization": "fp8-scaled-mm",
+    "offloading": "text_encoder_disk_transformer_resident",
+    "checkpoint_file": "ltx-2-19b-dev-fp8.safetensors",
+    "code_revision": "e98f6d927d83c92ef2be6aec76c8440b19306e39",
+    "encoder_repository": "google/gemma-3-12b-it-qat-q4_0-unquantized",
+    "encoder_revision": "68f7ee4fbd59087436ada77ed2d62f373fdd4482",
+    "frames": 49,
+    "actual_frames": 49,
+    "generation_and_export_seconds": 456.3054164150017,
+    "gpu": "NVIDIA L4",
+    "peak_allocated_gib": 21.435378551483154,
+    "torch": "2.9.1+cu128",
+    "session_setup_seconds": 9.019695178000347
+  }
+}

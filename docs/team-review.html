@@ -43,7 +43,8 @@ textarea { display:block; width:100%; margin:4px 0 12px; }
   <label>Pair <select id="pair"></select></label>
   <button id="next" type="button">Next</button>
 </nav>
-<p class="prompt"><strong>Generation prompt</strong><br><span id="prompt"></span></p>
+<p class="prompt"><strong>Original prompt for scoring</strong><br><span id="prompt"></span></p>
+<p class="prompt" id="generation-prompt-block" hidden><strong>Revised prompt sent to LTX-2</strong><br><span id="generation-prompt"></span></p>
 <section class="frames" aria-label="Candidate frames">
   <figure><a id="link-a" target="_blank" rel="noopener"><img id="frame-a" alt="Candidate frame A"></a><figcaption>Frame A</figcaption></figure>
   <figure><a id="link-b" target="_blank" rel="noopener"><img id="frame-b" alt="Candidate frame B"></a><figcaption>Frame B</figcaption></figure>
@@ -138,6 +139,8 @@ function show() {
   const entry = state.ratings[item.id];
   get("pair").value = item.id;
   get("prompt").textContent = item.prompt;
+  get("generation-prompt-block").hidden = !item.generation_prompt_text;
+  get("generation-prompt").textContent = item.generation_prompt_text ?? "";
   for (const [i, suffix] of ["a", "b"].entries()) {
     get("frame-" + suffix).src = item.images[i];
     get("link-" + suffix).href = item.images[i];

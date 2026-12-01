@@ -1,0 +1,9 @@
+{
+  "experiment_name": "ltx2-proposed-raw-musiq",
+  "quality_threshold": null,
+  "threshold_rationale": "Record every sampled frame score. Apply the same locked cutoff as the baseline when building the team review packet.",
+  "frame_interval": 0.75,
+  "metric": "musiq",
+  "device": "cpu",
+  "weights": {"consistency": 1, "visibility": 1, "prompt_adherence": 1, "variation": 1}
+}

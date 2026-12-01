@@ -4,6 +4,8 @@ University of Houston — Computational Biomedicine Lab
 
 This research project evaluates text-to-video generation for synthetic tattoo-recognition imagery. It compares baseline and proposed generation methods, extracts video frames, scores perceptual quality with MUSIQ, and records manual reviews of candidate image pairs.
 
+See [TattooGen Study Results and Reproduction](README_STUDY.md) for the completed experiment, dataset exports, and instructions for reproducing the study.
+
 ## Setup
 
 Use a dedicated Python 3.11 or 3.12 environment. From the repository root:

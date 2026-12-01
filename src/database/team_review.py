@@ -26,6 +26,7 @@ def load_study(db, phase, source, config):
     pairs = {}
     for row in db.execute(
         """SELECT g.generation_id, g.prompt_id, p.prompt_text,
+                  json_extract(g.settings_json, '$.generation_prompt_text') AS generation_prompt_text,
                   r.scoring_run_id, r.config_json, r.provenance_json
            FROM generation g JOIN prompt p USING (prompt_id)
            LEFT JOIN scoring_run r ON r.scoring_run_id = (
@@ -54,7 +55,11 @@ def load_study(db, phase, source, config):
         for frame in frames:
             if digest(ROOT / frame["image_path"]) != frame["sha256"]:
                 raise ValueError(f"Image {frame['image_id']} changed since scoring.")
-        clips[gid] = {**dict(row), "frames": frames}
+        clip = dict(row)
+        generation_prompt = clip.pop("generation_prompt_text")
+        if generation_prompt and generation_prompt != clip["prompt_text"]:
+            clip["generation_prompt_text"] = generation_prompt
+        clips[gid] = {**clip, "frames": frames}
         passing = [f for f in frames if f["score"] >= config["quality_threshold"]]
         for first, second in combinations(passing, 2):
             pair_id = f"P{len(pairs) + 1:03d}"
@@ -86,7 +91,11 @@ def build_packet(clips, pairs, packet_id, output):
         for frame in (first, second):
             name = images.setdefault(frame["image_path"], f"frames/{len(images) + 1:03d}.png")
             paths.append(name)
-        items.append({"id": pair_id, "prompt": clips[gid]["prompt_text"], "images": paths})
+        clip = clips[gid]
+        item = {"id": pair_id, "prompt": clip["prompt_text"], "images": paths}
+        if "generation_prompt_text" in clip:
+            item["generation_prompt_text"] = clip["generation_prompt_text"]
+        items.append(item)
     data = json.dumps({"id": packet_id, "items": items}).replace("<", "\\u003c")
     template = (ROOT / "docs/team-review.html").read_text(encoding="utf-8")
     output.parent.mkdir(parents=True, exist_ok=True)
